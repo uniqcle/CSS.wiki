@@ -1,6 +1,9 @@
 ### CSS
 * [Intro](https://github.com/uniqcle/CSS/wiki)
-* [CSS Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
+
+<details> 
+<summary>  CSS Selectors  </summary> 
+
   - [Tag Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#tag-selectors)
   - [Class Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#class-selectors)
   - [ID Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#id-selectors)
@@ -8,6 +11,11 @@
   - [Priority](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#priority)
   - [Inheritance](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#inheritance)
   - [Pseudo Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#pseudo-selectorselements)
+
+</details>
+
+* [](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
+
 * [Fonts](https://github.com/uniqcle/CSS/wiki#fonts)
   - [Including Fonts](https://github.com/uniqcle/CSS/wiki/Fonts#including-fonts)
   - [Short Record](https://github.com/uniqcle/CSS/wiki/Fonts#short-record)
