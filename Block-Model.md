@@ -148,8 +148,10 @@ transform: scale(2,3); /* ширина 2, высота 3. */
 ```css
 transform: skew(30deg, 30deg);  
 ```
+
+Матрица преобразований
 ```css
-Transform: matrix(1.2, 0.2, ); 
+transform: matrix(1.2, 0.2, ); 
 ```
  
 ```css
