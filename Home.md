@@ -246,7 +246,7 @@ a:visited:hover{ // При наведении на посещенную ссыл
 }
 ```
 ## Fonts
-### Including Fonts/Short
+### Including Fonts
 ```css
 @font-face{
 	font-family: "Open Sans"; 
