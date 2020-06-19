@@ -279,7 +279,7 @@ font: [font-style] [font-weight] [font-size] [line-height][font-family];
 }
 ```
 
-## Font Size 
+### Font Size 
 ```%``` - Проценты. По умолчанию, 100%
 
 ```em``` – единицы. 1.1em (110%), 1.2 (120%)
