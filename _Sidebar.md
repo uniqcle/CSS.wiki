@@ -8,4 +8,6 @@
   - [Priority](https://github.com/uniqcle/CSS/wiki#priority)
   - [Inheritance](https://github.com/uniqcle/CSS/wiki#inheritance)
   - [Pseudo Selectors](https://github.com/uniqcle/CSS/wiki#pseudo-selectorselements)
-* Fonts
+* [Fonts](https://github.com/uniqcle/CSS/wiki#fonts)
+  - [Including Fonts](https://github.com/uniqcle/CSS/wiki#including-fonts)
+  - [Short Record](https://github.com/uniqcle/CSS/wiki#short-record)
