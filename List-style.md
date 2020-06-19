@@ -39,6 +39,6 @@ List-style-position:  outside | inside;
 ### List-style-image
 
 ```css
-List-style-image: url (“../image/arrow.png”); 
+List-style-image: url ("../image/arrow.png"); 
 ```
 
