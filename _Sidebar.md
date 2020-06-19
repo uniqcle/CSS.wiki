@@ -12,3 +12,4 @@
   - [Including Fonts](https://github.com/uniqcle/CSS/wiki#including-fonts)
   - [Short Record](https://github.com/uniqcle/CSS/wiki#short-record)
   - [Font Size](https://github.com/uniqcle/CSS/wiki#font-size)
+  - [Bold, Cursive](https://github.com/uniqcle/CSS/wiki#bold-cursive)
