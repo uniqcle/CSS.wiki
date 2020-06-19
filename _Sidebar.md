@@ -72,7 +72,7 @@
   - [margin/padding](https://github.com/uniqcle/CSS/wiki/Block-Model#marginpadding)
   - [height/width](https://github.com/uniqcle/CSS/wiki/Block-Model#heightwidth)
   - [min-width/max-width](https://github.com/uniqcle/CSS/wiki/Block-Model#min-widthmax-width)
-  - [display:block/inline-block](https://github.com/uniqcle/CSS/wiki/Block-Model#displayblockinline-block)
+  - [display](https://github.com/uniqcle/CSS/wiki/Block-Model#displayblockinline-block)
   - [float](https://github.com/uniqcle/CSS/wiki/Block-Model#float)
   - [overflow](https://github.com/uniqcle/CSS/wiki/Block-Model#overflow)
   - [background](https://github.com/uniqcle/CSS/wiki/Block-Model#background)
