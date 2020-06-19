@@ -48,7 +48,9 @@ display:flex;            /* гибкий. Изменяет высоту и ши�
 ```
 Во встроенных элементах (span, ol) нет верхних и нижних полей. Только левые и правые
 
-inline-block
+<details> 
+<summary>  inline-block </summary> 
+
 - ```<a href="#">...</a>```
 - ```<i>...</i>```
 - ```<b>...</b>```
@@ -58,7 +60,10 @@ inline-block
 - ```<img>```
 - ```<input>```
 
-block
+</details>
+
+<details> 
+<summary>  block </summary> 
  
 - ```<h1>...</h1>```
 - ```<h2>...</h2>```
@@ -84,6 +89,8 @@ block
 - ```<pre>…</pre>```
 - ```<section>…</section>```
 - ```<ul>…</ul>```
+
+</details>
  
 ```css
 .menu ul{
