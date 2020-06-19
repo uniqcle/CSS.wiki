@@ -3,7 +3,7 @@
 <details> 
 <summary>  Intro </summary> 
 
-   - [Including CSS](https://github.com/uniqcle/CSS/wiki)
+   - [Including CSS](https://github.com/uniqcle/CSS/wiki/Include-CSS)
    - [Media Queries](https://github.com/uniqcle/CSS/wiki/Media-Queries)
 
 </details>
