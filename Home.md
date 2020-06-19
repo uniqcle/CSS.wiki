@@ -80,3 +80,19 @@ P{
 Color:red !important; 
 }
 ```
+## Inheritance
+[Check Inheritance Specification](https://www.w3.org/TR/CSS21/propidx.html)
+```css
+body 
+{
+font: 14px Tahoma; 
+color: #70E940  ;
+}
+```
+- Заголовки не наследуют размер;
+
+- не применяются для ссылок; 
+
+- border не наследуются
+
+К таким ненаследуемым свойствам относятся: **ширина**, **высота**, **отступы**, **режим позиционирования** и **другие**.
