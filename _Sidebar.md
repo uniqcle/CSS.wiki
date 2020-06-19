@@ -70,6 +70,21 @@
 <summary>  Block Model </summary> 
 
   - [margin/padding](https://github.com/uniqcle/CSS/wiki/Block-Model#marginpadding)
+  - [height/width](https://github.com/uniqcle/CSS/wiki/Block-Model#heightwidth)
+  - [min-width/max-width](https://github.com/uniqcle/CSS/wiki/Block-Model#min-widthmax-width)
+  - [display:block/inline-block](https://github.com/uniqcle/CSS/wiki/Block-Model#displayblockinline-block)
+  - [float](https://github.com/uniqcle/CSS/wiki/Block-Model#float)
+  - [overflow](https://github.com/uniqcle/CSS/wiki/Block-Model#overflow)
+  - [background](https://github.com/uniqcle/CSS/wiki/Block-Model#background)
+  - [visibility](https://github.com/uniqcle/CSS/wiki/Block-Model#visibility)
+  - [box-shadow](https://github.com/uniqcle/CSS/wiki/Block-Model#box-shadow)
+  - [resize](https://github.com/uniqcle/CSS/wiki/Block-Model#resize)
+  - [gradient](https://github.com/uniqcle/CSS/wiki/Block-Model#gradient)
+  - [position](https://github.com/uniqcle/CSS/wiki/Block-Model#positionabsoluterelativefixed)
+  - [z-index](https://github.com/uniqcle/CSS/wiki/Block-Model#z-index)
+  - [transform](https://github.com/uniqcle/CSS/wiki/Block-Model#transform-rotate--translate--scale--skew--matrix)
+  - [-webkit-transition](https://github.com/uniqcle/CSS/wiki/Block-Model#-webkit-transition)
+  - [Animation](https://github.com/uniqcle/CSS/wiki/Block-Model#animation)
 
 </details> 
 
