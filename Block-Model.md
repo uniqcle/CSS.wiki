@@ -94,3 +94,72 @@ block
 	display: block;
 }
 ```
+
+### ```visibility```
+
+```css
+visibility: hidden;   /* Скрывает, но блок остается под контент */
+display:none;  /* Скрывает даже контент */
+```
+
+### ```box-shadow```  
+```css
+box-shadow: 5px 5px 20px blue; /*  по оси x / по оси y / размытость / цвет тени */
+```
+
+### ```resize```
+
+Изменение блока
+
+```css
+resize: both/vertical/horizontal/none
+```
+
+### ```transform: rotate() / translate() / scale() / skew() / matrix()```
+
+Трансформация элементов
+
+```css
+transform: rotate();  /* Поворот элемента */
+```
+```css
+transform: rotate(30deg);  
+/* Обычно прописывается для браузеров -webkit- */
+transform: rotate(-80deg);
+```
+
+transform: translate(); Смещение элемента. Сдвигает его.
+
+transform: translate(30px, 30px); по оси х и y
+
+
+transform: scale(); изменяет размеры изображения. 
+
+Transform: scale(1,1); 1 к 1. 
+Transform: scale(2,3); ширина 2, высота 3. 
+
+Transform: skew(30deg, 30deg); наклон блока. 
+
+Transform: matrix(1.2, 0.2, ); 
+
+6 параметров:
+1.2 Ширина элементов. Соответствует scale.
+0.2 наклон по горизонтале. Значение skew. (20% градусов. 0.3 – 30% итд).
+Наклон по вертикали. 
+Подробнее https://html5book.ru/css3-transform/  
+
+```css
+.new{
+	width: 300px;
+	height: 300px;
+	background-color: red;
+	margin-left: 200px;
+	box-shadow: 5px 5px 5px blue;
+	-webkit-transition: 
+		transform 1s linear;
+}
+
+.new:hover{
+-webkit-transform: rotateX(200deg) ;
+}
+```
