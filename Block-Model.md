@@ -14,3 +14,23 @@ padding: 10px 20px //по 2 значения. Верхний и нижний –
 ```css
 margin: 10px auto 5 px auto //Выравнивание слева и справа блока в контейнере
 ```
+
+### Height/Width
+
+```css
+Width: 550px;   /* ширина блока */
+Height: 200px;  /* высота блока */
+```
+
+### Overflow
+
+```css
+overflow: hidden | auto | scroll | visible   /* что делать с контентом если он не помещается в блок. */
+```
+
+### Min-width/Max-width
+
+```css
+min-width: 650px; 
+max-width: 1100px;
+```
