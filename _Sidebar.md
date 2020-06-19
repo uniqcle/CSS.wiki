@@ -5,3 +5,4 @@
   - [Class Selectors](https://github.com/uniqcle/CSS/wiki#class-selectors)
   - [ID Selectors](https://github.com/uniqcle/CSS/wiki#id-selectors)
   - [Attribute Selectors](https://github.com/uniqcle/CSS/wiki#attribute-selectors)
+* [Priority](https://github.com/uniqcle/CSS/wiki#priority)
