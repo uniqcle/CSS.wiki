@@ -166,4 +166,104 @@ col-md-pull-*    справа <- налево
 ```
 А также ```http://fontawesome.io/icons/```
 
+### Menu
+
+<details> 
+<summary> Top Menu </summary> 
+
+```html
+    <div class="container">
+        <div class="row">
+            <nav class = "navbar navbar-default">
+                <div class = "navbar-header">
+                    <button type = "button" class = "btn btn-default navbar-toggle" data-toggle = "collapse" data-target = "#menu">
+                        <span class = "icon-bar"></span>
+                        <span class = "icon-bar"></span>
+                        <span class = "icon-bar"></span>
+                    </button>
+
+                    <div class = "navbar-brand">Logo</div>
+                </div>
+
+                <div class = "collapse navbar-collapse" id = "menu">
+                    <ul class = "nav navbar-nav">
+                        <li><a href = "#">Главная</a></li>
+                        <li><a href = "#">О компании</a></li>
+
+                        <li class = "dropdown">
+                        <a href = "#" class = "dropdown-toggle" data-toggle = "dropdown">Каталог <b class = "caret"></b></a>
+                            <ul class = "dropdown-menu">
+                                <li><a href = "#">Каталог</a></li>
+                                <li><a href = "#">Каталог</a></li>
+                                <li><a href = "#">Каталог</a></li>
+                                <li><a href = "#">Каталог</a></li>
+                                <li><a href = "#">Каталог</a></li>
+
+                            </ul>
+                        </li>
+                        <li><a href = "#">Контакты</a></li>
+                        
+                    </ul>
+
+                    <ul class = "nav navbar-nav navbar-right">
+                        <li class = "dropdown">
+                        <a href = "#" class = "dropdown-toggle" data-toggle = "dropdown">
+                        Link <b class = "caret"></b> </a>
+                            <ul class = "dropdown-menu">
+                                <li><a href = "#">LInk</a></li>
+                                <li><a href = "#">Link 2</a></li>
+                            </ul>
+                        </li>
+                        <li><a href = "#">Link</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </div>
+```
+
+</details>
+
+### Panels
+
+```html
+<div class="panel panel-default">
+  <div class="panel-heading">Panel heading without title</div>
+  <div class="panel-body">
+    Panel content
+  </div>
+</div>
+
+<div class="panel panel-default">
+  <div class="panel-heading">
+    <h3 class="panel-title">Panel title</h3>
+  </div>
+  <div class="panel-body">
+    Panel content
+  </div>
+<div class="panel-footer">Panel footer</div>
+</div>
+```
+
+### Accordion
+
+```html
+<div class = "panel-group" id="accordeon">
+      <div class="panel panel-default">
+           <div class="panel-heading">
+              <h4 class = "panel-title">
+              <a href = "#collapse1" data-parent = "#accordeon"  data-toggle = "collapse">Открыть первый слайд1</a></h4>
+           </div>
+       <div class="collapse panel-collapse in" id = "collapse1">
+            <div class="panel-body">
+             Lorem ipsum dolor sit amet, consectetur adipisicing elit. Consequuntur dolore natus autem repudiandae laudantium maxime ullam earum, sapiente, error deleniti reprehenderit architecto a, ab inventore exercitationem optio! Quidem, pariatur, rerum?
+             </div>
+       </div>
+       </div>
+                   
+      <div class="panel panel-default"></div>
+      <div class="panel panel-default"></div>
+</div>
+
+<!-- чтобы другие вкладки скрывались, нужно добавить data-parent = "#accordeon" в ссылки --> 
+```
 
