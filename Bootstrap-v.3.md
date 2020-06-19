@@ -1,0 +1,169 @@
+### Grid 
+```html
+<!-- Основной класс .container -->
+<div class="container">
+  ...
+</div>
+
+<!-- Растягивающий --> 
+<div class="container-fluid">
+  ...
+</div>
+```
+```
+col-lg-       1170px (для больших экранов)
+col-md-       960px  (для ноутбуков)
+col-sm-       750px  (планшетов)
+col-xs-       (auto)(телефонов)	
+
+Не отображает элементы
+.d-none и d-{sm,md,lg,xl}-none  
+
+Сдвиг столбцов
+col-md-offset-*  сдвиг на опредленное количество. Соответствует margin-left
+col-md-push-*    слева –> направо
+col-md-pull-*    справа <- налево
+```
+
+### Typography
+```html
+<small></small> - 85% от того текста, в котором находится тег <small>
+
+<mark>Маркировка текста. Выделение текста среди другого текста</mark>
+
+<p class = "text-left">Равнение по левому краю</p>
+<p class = "text-center">Равнение по центру</p>
+<p class = "text-right">Равнение по правому краю</p>
+<p class = "text-justify">Равнение по обоим краям</p>
+<p class = "text-nowrap">Текст без переносов</p>
+
+<blockquote class = "blockquote-reverse">Умная мысль  // текст выравнивает по правому краю
+			<footer>Footer</footer> // подпись к цитате
+</blockquote>
+
+<p class = "text-uppercase">ВЕРХНИЙ РЕГИСТР</p>
+<p class = "text-lowercase">НИЖНИЙ РЕГИСТР</p>
+<p class = "text-capitalize">Буквы С ЗАГЛАВНОЙ</p>
+
+<pre> Текст учитывает пробелы </pre>
+<code>Для строк кода </code>
+
+<p class = "text-muted">Выделение серым цветом</p>
+<p class = "text-primary">Выделение синим цветом</p>
+<p class = "text-success">Выделение зеленым цветом</p>
+<p class = "text-info">Выделение синим цветом</p>
+<p class = "text-wraning">Темно-красным цветом</p>
+<p class = "text-danger">Красный цвет</p>
+
+<p class = "bg-primary">Выделение синим цветом</p>
+<p class = "bg-success">Выделение зеленым цветом</p>
+<p class = "bg-info">Выделение синим цветом</p>
+<p class = "bg-wraning">Темно-красным цветом</p>
+<p class = "bg-danger">Красный цвет</p>
+```
+
+### Table
+```html
+<table class="table">
+  ...
+</table>
+```
+```
+.table-striped  - в виде «зебры»
+.table-bordered – определяет границы
+.table-hover  - отображает курсор строк при наведении
+.table-condensed  - более компактная таблица
+```
+
+Контекстные классы для выделения отдельных строк или ячеек: ```.active```  ```.success```  ```.info```  ```.warning```  ```.danger```
+
+Адаптивная таблица
+```html
+<div class="table-responsive">
+  <table class="table">
+    ...
+  </table>
+</div>
+```
+
+### Forms
+
+Формы в меню
+```html
+<form class = "navbar-form navbar-right">
+        <div class = "form-group">
+                 <input type = "text" name = "" value  = "" placeholder = "email" class = "form-control">
+        </div>
+        <div class = "form-group">
+                  <input type = "password" placeholder = "password" class = "form-control">
+        </div>        
+<button type = "button" class = "btn btn-success">Вход</button>        
+ </form>
+```
+
+### Buttons
+
+Темы для кнопок:
+```html
+    <a href="#" class = "btn btn-default active">Кнопка</a>
+    <a href="#" class = "btn btn-primary">Кнопка</a>
+    <a href="#" class = "btn btn-success">Кнопка</a>
+    <a href="#" class = "btn btn-warning">Кнопка</a>
+    <a href="#" class = "btn btn-info">Кнопка</a>
+    <a href="#" class = "btn btn-danger">Кнопка</a>
+    <a href="#" class = "btn btn-link">Кнопка</a>
+```
+
+```btn-lg```, ```.btn-sm```, ```.btn-xs``` Размер кнопки
+
+```.active```, ```.disabled``` Активная и неактивная кнопка
+
+```.btn-block``` Занимает всю ширину родительского блока
+
+```.btn-group``` Группировка в панель кнопок
+
+```html
+<div class = “btn-toolbar”>
+<div class="btn-group btn-group-vertical">
+    <a href="#" class = "btn btn-primary">Кнопка</a>
+    <a href="#" class = "btn btn-success">Кнопка</a>
+    <a href="#" class = "btn btn-warning">Кнопка</a>
+</div>
+</div>
+```
+```
+.btn-group-lg увеличивает размер группы кнопок
+.btn-group-justified – на всю ширину ряда, в котором они находятся. 
+.btn-group-vertical – устанавливает верникально
+
+.btn-toolbar – для перехода на другую строку. 
+```
+ 
+Выпадающие кнопки
+```html
+<div class = "btn-group">
+      <button type = "button" class = "btn btn-primary">Profile</button>
+      <a href = "#" class = "btn btn-primary dropdown-toggle" data-toggle = "dropdown"> <span class = "caret"></span></a>
+                            <ul class = "dropdown-menu">
+                               <li><a href="#">Link</a> </li>
+                               <li><a href="#">Link</a> </li>
+                               <li><a href="#">Link</a> </li>
+                               <li><a href="#">Link</a> </li>
+                               <li><a href="#">Link</a> </li>
+                             </ul>
+</div>
+```
+
+### GlyphIcons
+```html
+<button class = "btn btn-success">
+	<i class = "glyphicon glyphicon-ok"></i>
+		ОК
+</button>
+
+
+<span class = "badge">343</span>
+```
+А также ```http://fontawesome.io/icons/```
+
+
