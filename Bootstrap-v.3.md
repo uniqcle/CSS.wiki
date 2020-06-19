@@ -310,3 +310,324 @@ col-md-pull-*    справа <- налево
 ```
 
 </details>
+
+### Tabs
+
+<details> 
+<summary>  Tabs </summary> 
+
+```html
+<!--Вкладки --> 
+<div class = "tabs">
+
+<!--Навигация по вкладкам --> 
+<ul class = "nav nav-tabs">
+   <li class = "active"><a href = "#tab1" data-toggle = "tab">Tab 1</a></li>
+   <li><a href = "#tab2" data-toggle = "tab">Tab 2</a></li>
+   <li><a href = "#tab3" data-toggle = "tab">Tab 3</a></li>
+</ul>
+
+<!--Содержание вкладок -->
+<div class = "tab-content">
+
+<div class="tab-pane fade in active" id = "tab1">
+…
+</div>
+
+<div class="tab-pane fade" id = "tab2">
+…
+</div>
+
+<div class="tab-pane fade" id = "tab3">
+…
+</div>
+</div>
+
+</div>
+<!-- закрытие вкладок-->
+
+
+Стилизация вкладок под кнопки  - pills
+<ul class = "nav nav-pills">
+            <li><a href = "#home" data-toggle = "pill">Home</a></li>
+            <li><a href = "#profile" data-toggle = "pill">Profile</a></li>
+            <li  class = "active"><a href = "#message" data-toggle = "pill">Messages</a></li>
+            <li><a href = "#set" data-toggle = "pill">Settings</a></li>
+        </ul>
+
+        <div class = "tab-content">
+            <div class = "tab-pane fade" id = "home">Вкладка домой</div>
+            <div class = "tab-pane fade in" id = "home">Вкладка профиль</div>
+
+            <div class = "tab-pane fade" id = "message">Вкладка Сообщения</div>
+            <div class = "tab-pane fade" id = "set">Вкладка Настройки</div>
+        </div>
+Fade – придает плавность при переключении
+In – устанавливает вкладку по умолчанию при загрузке страницы
+```
+
+</details>
+
+### JS Collapse/Spoiler
+
+<details> 
+<summary>  JS Collapse/Spoiler </summary> 
+
+```html
+<a href="#col" class = "btn btn-primary spoiler collapsed" data-toggle = "collapse">Link</a>
+
+<div class = "collapse well" id = "col">
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Hic corrupti cupiditate similique quis consectetur. Reiciendis impedit, laborum cum architecto, illo iure, quo sit unde obcaecati repellendus corporis beatae est maiores.
+</div>
+
+Класс in дополнительно открывает скрытый текст. 
+
+.collapsed дополнительно устанавливается для ссылки и позволяет определить, когда ссылка открыта и закрыта. 
+collapsed спойлер закрыт. 
+collapsed отсутствует спойлер открыт. 
+
+Правки в css
+
+a.spoiler:before{
+	content: "-";
+ }
+
+ a.spoiler.collapsed:before{
+ 	content: "+";
+ }
+
+```
+
+</details>
+
+### Tips
+
+<details> 
+<summary>  Tips </summary> 
+
+```html
+<button type = "button" class = "btn btn-link" data-toggle = "tooltip" title = "Lorem ipsum dolor sit amet" data-target = "#" data-placement = "top right bottom left">dfdfdfdf</button>
+
+В конце добавляется скрипт
+[data-toggle = "tooltip"]для всех
+a[data-toggle = "tooltip"] – для ссылок
+
+<script>
+      $(document).ready(function(){
+        $('[data-toggle = "tooltip"]').tooltip();
+      });
+</script>
+
+А это всплывающее окно
+
+<button type = "button" class = "btn btn-success" data-toggle = "popover" title = "Заголовок окна" data-content = "Сообщение в окне" data-trigger = “hover”>Link</button>
+
+
+    <script>
+      $(document).ready(function(){
+        $('[data-toggle = "popover"]').popover();
+      });
+    </script>
+```
+
+</details>
+
+### Slider
+
+<details> 
+<summary>  Slider </summary> 
+
+```html
+<div class = "carousel slide" id = "carousel">
+            <!--Индикаторы слайдов --> 
+            <ol class = "carousel-indicators">
+                <li class = "active" data-target = "#carousel" data-slide-to = "0"> </li>
+                <li data-target = "#carousel" data-slide-to = "1"></li>
+                <li data-target = "#carousel" data-slide-to = "2"></li>
+            </ol>
+
+            <!--Слайды--> 
+            <div class = "carousel-inner">
+                <div class = "item active">
+                    <img src = "slide.jpg">
+                    <div class = "carousel-caption">
+                    <h3>Заголовок слайда</h3>
+                    <p>Lorem ipsum dolor  </p> 
+                    </div>
+                </div>
+                <div class = "item">
+                    <img src = "slide.jpg">
+                    <div class = "carousel-caption">
+                    <h3>Заголовок слайда</h3>
+                    <p>Lorem ipsum dolor sit  </p> 
+                    </div>
+                </div>
+                <div class = "item">
+                    <img src = "slide.jpg">
+                    <div class = "carousel-caption">
+                    <h3>Заголовок слайда</h3>
+                    <p>Lorem ipsum dolor sit  </p> 
+                    </div>
+                </div>
+            </div>
+
+            <!--Ссылка влево и ссылка вправо --> 
+            <a href = "#carousel" class = "left carousel-control" data-slide = "prev">
+                <span class = "glyphicon glyphicon-chevron-left"></span>
+            </a>
+            <a href = "#carousel" class = "right carousel-control" data-slide = "next">
+                <span class = "glyphicon glyphicon-chevron-right"></span>
+            </a>
+
+        </div>
+        </div>
+```
+
+</details> 
+
+### Progress Bar
+
+<details> 
+<summary>  Progress Bar </summary> 
+
+```html
+<div class="progress">
+    <div class="progress-bar progress-bar-primary" style = "min-width: 2%; width:37%; ">
+10%
+    </div>
+</div>
+     
+           
+<div class="progress">
+    <div class="progress-bar progress-bar-success progress-bar-striped active" style = "width:50%;">
+   </div>
+</div>
+
+<div class="thumbnail">
+                    <img src = "http://placehold.it/400x240">
+                    <div class="caption">
+                        <h4><a href = "#">Название статьи</a></h4>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Facere provident soluta illo  </p>
+                        <a href = "#" class = "btn btn-success">Подробнее</a>
+                    </div>
+</div>
+```
+
+</details> 
+
+<details> 
+<summary>  Pagination </summary> 
+
+```html
+<nav class = "text-center">
+        <ul class = "pagination">
+            <li>
+            <a href = "#"><span aria-hidden="true">&laquo;</span></a>
+            </li>
+            <li class = "active"><a href="#">1</a></li>
+            <li><a href="#">2</a></li>
+            <li><a href="#">3</a></li>
+            <li>
+            <a href = "#"><span aria-hidden="true">&raquo;</span></a>
+            </li>
+        </ul>
+</nav>
+
+    <nav>
+        <ul class = "pager">
+            <li><a href="#"> &larr; Назад</a></li>
+            <li><a href="#">Вперед &rarr; </a></li>
+        </ul>
+    </nav>
+
+    <nav>
+        <ul class = "pager">
+            <li class = "previous"><a href="#"> &larr; Назад</a></li>
+            <li class = "next disabled"><a href="#">Вперед &rarr; </a></li>
+        </ul>
+    </nav>
+```
+
+</details>
+
+### BreadCrumbs
+
+<details> 
+<summary>  Breadcrumbs </summary> 
+
+```html
+    <ol class="breadcrumb">
+        <li>
+        <i class="fa fa-home" aria-hidden="true"></i>
+        </li>
+        <li><a href="#">Блог</a></li>
+        <li><a href="#">Категории</a></li>
+        <li><a href="#">Название статьи</a></li>
+    </ol>
+```
+
+Можно использовать как нумерованный список ul, так и не нумерованный
+
+Если требуется поменять разделители
+```html
+<div class="container">
+    <ol class="breadcrumb">
+        <li>
+        <a href = "#"><i class="fa fa-home" aria-hidden="true"></i></a>
+        </li>
+        <li><a href="#">Блог</a></li>
+        <li><a href="#">Категории</a></li>
+        <li>Название статьи</li>
+    </ol>
+</div>
+```
+
+А в css меняем 
+```css
+.breadcrumb > li + li:before{
+	content: '\f105';
+	font-family: FontAwesome;
+}
+```
+
+</details>
+ 
+Footer ```https://bootsnipp.com/snippets/2q1nr```
+
+### Window Alert
+
+```html
+<div class="alert alert-warning">
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab delectus autem voluptas, velit in vel harum cumque iure debitis et, ipsam. Saepe ullam ipsam consequatur, recusandae dignissimos odit necessitatibus odio.
+</div>
+```
+
+Закрывается окно
+Вариант 1
+```html
+<div class="alert alert-warning alert-dismissible">
+  <button type = "button" class = "close" data-dismiss = "alert">
+  <i class="fa fa-times" aria-hidden="true"></i>
+  </button>
+
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab delectus autem voluptas, velit in vel harum cumque iure debitis et, ipsam. Saepe ullam ipsam consequatur, recusandae dignissimos odit necessitatibus odio.
+    <a href = "#" class = "alert-link">click</a>
+</div>
+```
+
+Вариант 2
+```html
+<div class="alert alert-warning alert-dismissible">
+    <button type = "button" class = "close" data-dismiss = "alert">
+    <i class="fa fa-times" aria-hidden="true"></i>
+     </button>
+Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ab delectus autem voluptas, velit in vel harum cumque iure debitis et, ipsam. Saepe ullam ipsam consequatur, recusandae dignissimos odit necessitatibus odio.
+
+<button type = "button" class = "btn btn-default" data-dismiss = "alert">
+OK
+</button>
+
+<button type = "button" class = "btn btn-danger" data-dismiss = "alert">
+Отмена
+</button>
+```
