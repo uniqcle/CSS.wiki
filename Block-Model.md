@@ -128,26 +128,27 @@ transform: rotate(30deg);
 transform: rotate(-80deg);
 ```
 
+```css
 transform: translate(); Смещение элемента. Сдвигает его.
+```
+```css
+transform: translate(30px, 30px); /* по оси х и y */
+```
+```css
+transform: scale(); /* изменяет размеры изображения. */
+```
+```css
+transform: scale(1,1); 1 к 1. 
+transform: scale(2,3); /* ширина 2, высота 3. */ 
+```
 
-transform: translate(30px, 30px); по оси х и y
-
-
-transform: scale(); изменяет размеры изображения. 
-
-Transform: scale(1,1); 1 к 1. 
-Transform: scale(2,3); ширина 2, высота 3. 
-
-Transform: skew(30deg, 30deg); наклон блока. 
-
+```css
+transform: skew(30deg, 30deg); /* наклон блока. */
+```
+```css
 Transform: matrix(1.2, 0.2, ); 
-
-6 параметров:
-1.2 Ширина элементов. Соответствует scale.
-0.2 наклон по горизонтале. Значение skew. (20% градусов. 0.3 – 30% итд).
-Наклон по вертикали. 
-Подробнее https://html5book.ru/css3-transform/  
-
+```
+ 
 ```css
 .new{
 	width: 300px;
