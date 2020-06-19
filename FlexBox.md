@@ -4,10 +4,10 @@
 display: flex/inline-flex;
 ```
 ```css
-flex-direction: row/column/row-reverse/column-reverse; Выравнивание по горизонтали
+flex-direction: row/column/row-reverse/column-reverse; /* Выравнивание по горизонтали */ 
 ```
 ```css
-flex-wrap: nowrap/wrap/wrap-reverse/inherit/initial; Перенос блоков на новый ряд.
+flex-wrap: nowrap/wrap/wrap-reverse/inherit/initial; /* Перенос блоков на новый ряд. */
 ```
 ```css
 flex-flow: <flex-direction> <flex-wrap>;
@@ -34,7 +34,7 @@ align-content: flex-start/flex-end/center/stretch/space-around/space-between;
 order: int; 
 ```
 ```css
-flex-grow: int; flex-grow:0 | 1; //т.е относятся как 1 к 1.  Flex-grow:2; //элемент будет в 2 раза больше
+flex-grow: int; flex-grow:0 | 1; /* т.е относятся как 1 к 1.  Flex-grow:2;  элемент будет в 2 раза больше
 ```
 ```css
 flex-shrink: int (default 1); 
