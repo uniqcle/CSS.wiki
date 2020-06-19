@@ -21,4 +21,9 @@
   - [Letter Case](https://github.com/uniqcle/CSS/wiki#letter-case)
   - [Text Shadow](https://github.com/uniqcle/CSS/wiki#text-shadow)
   - [Word Wrap](https://github.com/uniqcle/CSS/wiki#word-wrap)
-* Border
+* [Border](https://github.com/uniqcle/CSS/wiki/border)
+  - [Short Record](https://github.com/uniqcle/CSS/wiki/border#short-record)
+  - [Border Width](https://github.com/uniqcle/CSS/wiki/border#border-width)
+  - [Border Style](https://github.com/uniqcle/CSS/wiki/border#border-style)
+  - [Border Color](https://github.com/uniqcle/CSS/wiki/border#border-color)
+  - [Border Radius](https://github.com/uniqcle/CSS/wiki/border#border-radius)
