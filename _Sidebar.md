@@ -4,6 +4,7 @@
 <summary>  Intro </summary> 
 
    - [Including CSS](https://github.com/uniqcle/CSS/wiki)
+   - [Media Queries](https://github.com/uniqcle/CSS/wiki/Media-Queries)
 
 </details>
 
