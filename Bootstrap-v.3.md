@@ -225,6 +225,9 @@ col-md-pull-*    справа <- налево
 
 ### Panels
 
+<details> 
+<summary>  Panels </summary> 
+
 ```html
 <div class="panel panel-default">
   <div class="panel-heading">Panel heading without title</div>
@@ -244,7 +247,12 @@ col-md-pull-*    справа <- налево
 </div>
 ```
 
+</details>
+
 ### Accordion
+
+<details> 
+<summary>  Accordion </summary> 
 
 ```html
 <div class = "panel-group" id="accordeon">
@@ -267,3 +275,4 @@ col-md-pull-*    справа <- налево
 <!-- чтобы другие вкладки скрывались, нужно добавить data-parent = "#accordeon" в ссылки --> 
 ```
 
+</details>
