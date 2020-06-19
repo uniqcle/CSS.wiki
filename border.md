@@ -30,11 +30,14 @@ Border-bottom-style: dotted (точечная) | dashed (пунктирная) |
 
 ### Border-color
 
+```css
 Border-color: #B34EE9; 
 Border-top-color: #B34EE9; 
 Border-bottom-color: #B34EE9; 
+```
 
 ### Border-radius
+
 ```css
 Border-radius: 4px; 
 
