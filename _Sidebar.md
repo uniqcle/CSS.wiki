@@ -7,4 +7,4 @@
   - [Attribute Selectors](https://github.com/uniqcle/CSS/wiki#attribute-selectors)
 * [Priority](https://github.com/uniqcle/CSS/wiki#priority)
 * [Inheritance](https://github.com/uniqcle/CSS/wiki#inheritance)
-* [Pseudo Selectors](https://github.com/uniqcle/CSS/wiki#pseudo-selectors)
+* [Pseudo Selectors](https://github.com/uniqcle/CSS/wiki#pseudo-selectorselements)
