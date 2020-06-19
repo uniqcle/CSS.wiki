@@ -124,33 +124,29 @@ resize: both/vertical/horizontal/none
 
 ### ```transform: rotate() / translate() / scale() / skew() / matrix()```
 
-Трансформация элементов
+```transform: rotate();``` Поворот элемента
 
-```css
-transform: rotate();  /* Поворот элемента */
-```
 ```css
 transform: rotate(30deg);  
 /* Обычно прописывается для браузеров -webkit- */
 transform: rotate(-80deg);
 ```
 
-```css
-transform: translate(); Смещение элемента. Сдвигает его.
-```
+```transform: translate(); ``` Смещение элемента. Сдвигает его.
+
 ```css
 transform: translate(30px, 30px); /* по оси х и y */
 ```
-```css
-transform: scale(); /* изменяет размеры изображения. */
-```
+
+```transform: scale();``` Изменяет размеры изображения.
+
 ```css
 transform: scale(1,1); 1 к 1. 
 transform: scale(2,3); /* ширина 2, высота 3. */ 
 ```
-
+Наклон блока.
 ```css
-transform: skew(30deg, 30deg); /* наклон блока. */
+transform: skew(30deg, 30deg);  
 ```
 ```css
 Transform: matrix(1.2, 0.2, ); 
