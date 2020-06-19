@@ -276,3 +276,37 @@ col-md-pull-*    справа <- налево
 ```
 
 </details>
+
+### Modal
+
+<details> 
+<summary>  Modal Windows </summary> 
+
+```html
+<li><a href = "#tab1" data-toggle = "modal">Link 1</a></li>
+
+
+ <div class = "modal fade" tabindex = "-1" id = "modal">
+         <div class = "modal-dialog modal-lg">
+               <div class = "modal-content">
+                      <!--Заголовок модального окна -->
+                <div class = "modal-header">
+                   <button class = "close" data-dismiss = "modal">x</button>
+                                <h4 class = "modal-title">Title</h4>
+                   </div>
+                            <!--Тело модального окна -->
+                            <div class = "modal-body">
+                                Содержание модального окна
+                            </div>
+                            <!--Футер модального окна -->
+                            <div class = "modal-footer">
+                                <button type = "button" class = "btn btn-danger" data-dismiss = "modal">
+                                Закрыть
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+```
+
+</details>
