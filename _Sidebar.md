@@ -72,3 +72,11 @@
   - [margin/padding](https://github.com/uniqcle/CSS/wiki/Block-Model#marginpadding)
 
 </details> 
+
+<details> 
+<summary> FlexBox </summary> 
+
+  - [Parent](https://github.com/uniqcle/CSS/wiki/FlexBox#parent)
+  - [Child](https://github.com/uniqcle/CSS/wiki/FlexBox#child)
+
+</details>
