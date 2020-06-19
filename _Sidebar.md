@@ -13,3 +13,12 @@
   - [Short Record](https://github.com/uniqcle/CSS/wiki#short-record)
   - [Font Size](https://github.com/uniqcle/CSS/wiki#font-size)
   - [Bold, Cursive](https://github.com/uniqcle/CSS/wiki#bold-cursive)
+* [Text](https://github.com/uniqcle/CSS/wiki#text)
+  - [Underline](https://github.com/uniqcle/CSS/wiki#underline)
+  - [Alignment](https://github.com/uniqcle/CSS/wiki#alignment)
+  - [Red Line](https://github.com/uniqcle/CSS/wiki#red-line)
+  - [Line/Height/Spacing](https://github.com/uniqcle/CSS/wiki#line-height-spacing)
+  - [Letter Case](https://github.com/uniqcle/CSS/wiki#letter-case)
+  - [Text Shadow](https://github.com/uniqcle/CSS/wiki#text-shadow)
+  - [Word Wrap](https://github.com/uniqcle/CSS/wiki#word-wrap)
+* Border
