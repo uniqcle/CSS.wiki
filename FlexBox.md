@@ -10,7 +10,7 @@ flex-direction: row/column/row-reverse/column-reverse; /* Выравнивани
 flex-wrap: nowrap/wrap/wrap-reverse/inherit/initial; /* Перенос блоков на новый ряд. */
 ```
 ```css
-flex-flow: <flex-direction> <flex-wrap>;
+flex-flow: flex-direction / flex-wrap;
 ```
 ```css
 justify-content: center/flex-start/flex-end/space-around/space-between;
@@ -27,14 +27,13 @@ align-content: flex-start/flex-end/center/stretch/space-around/space-between;
 
 Свойство работает только в случае, если разрешен перенос строк и указано направление ```flex-flow: row/row-reverse/column/column-reverse wrap/wrap-reverse;``` и высота flex-контейнера. Не наследуется.
 
-
-###Child
+### Child
 
 ```css
 order: int; 
 ```
 ```css
-flex-grow: int; flex-grow:0 | 1; /* т.е относятся как 1 к 1.  Flex-grow:2;  элемент будет в 2 раза больше
+flex-grow: int; flex-grow:0 | 1; /* т.е относятся как 1 к 1.  Flex-grow:2;  элемент будет в 2 раза больше */
 ```
 ```css
 flex-shrink: int (default 1); 
