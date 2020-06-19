@@ -19,3 +19,31 @@
 }
 ```
 Сафари, Хром ```-webkit-``` /  Мозила ```-moz-``` / Опера  ```-o-``` / Explorer ```–ms-```
+
+### Tag Selectors
+```css
+p
+{
+color: #404040;
+}
+```
+### Class Selectors
+```css
+.new
+{
+color: #404040;
+}
+```
+```html
+<p class = "new"> </p>
+```
+### ID Selectors
+```css
+#myList
+{
+color: #404040;
+}
+```
+```html
+<h2 id = "myList">  </p>
+```
