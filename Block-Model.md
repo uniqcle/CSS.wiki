@@ -161,6 +161,68 @@ box-shadow: 5px 5px 20px blue; /*  по оси x / по оси y / размыт�
 resize: both/vertical/horizontal/none
 ```
 
+
+### Gradient
+```css
+	background: -webkit-linear-gradient(10deg, #fff 10%, #000 80%);
+	/* 10 deg - наклон градиента */ 
+	/* #fff - первый цвет */
+	/* #000 - второй цвет цвет */
+	Проценты размытия
+```
+
+### ```float```
+
+Обтекание
+
+```css
+float: right;  - обтекание
+```
+```css
+.pic
+{
+	border: 1px solid #000000;
+	float: right;
+}
+
+/ *.clear очистка обтекания. Создается пустой блок <div class =”clear”></div> с классом. */
+{
+	clear: both | left | right; 
+}
+```
+
+### ```position:absolute/relative/fixed```
+
+Существует понятие ```«document flow»``` или ```«поток документа»```. Оно определяет то, как располагаются элементы на HTML-странице.
+
+Абсолютно позиционированные элементы исключаются из потока.
+Другие элементы как бы перестают их замечать и то место, где располагается абсолютно позиционированный элемент, считают пустым.
+
+```css
+/* Absolute Position  */
+#pic
+{
+	position: absolute;
+	top: 20px;
+	top: 10px;
+}
+
+/* Relative Position. Блок в блоке. <div relative> <div absolute> </div></div> 
+Блок с абсолютным позиционированием двигается по блогу относительного. */ 
+relative
+
+/* Закрепленный */
+fixed
+```
+
+
+### ```z-index```
+```css
+z-index: 1;
+z-index: 2; 
+// тот у кого z-индекс больше, тот и ближе к нам. 
+```
+
 ### ```transform: rotate() / translate() / scale() / skew() / matrix()```
 
 ```transform: rotate();``` Поворот элемента
