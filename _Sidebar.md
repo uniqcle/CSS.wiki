@@ -1,5 +1,11 @@
 ### CSS
-* [Intro](https://github.com/uniqcle/CSS/wiki)
+
+<details> 
+<summary>  Intro </summary> 
+
+   - [Including CSS](https://github.com/uniqcle/CSS/wiki)
+
+</details>
 
 <details> 
 <summary>  CSS Selectors  </summary> 
@@ -14,14 +20,20 @@
 
 </details>
 
-* [](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
 
-* [Fonts](https://github.com/uniqcle/CSS/wiki#fonts)
+<details> 
+<summary>  Fonts  </summary> 
+
   - [Including Fonts](https://github.com/uniqcle/CSS/wiki/Fonts#including-fonts)
   - [Short Record](https://github.com/uniqcle/CSS/wiki/Fonts#short-record)
   - [Font Size](https://github.com/uniqcle/CSS/wiki/Fonts#font-size)
   - [Bold, Cursive](https://github.com/uniqcle/CSS/wiki/Fonts#bold-cursive)
-* [Text](https://github.com/uniqcle/CSS/wiki/text)
+
+</details>
+
+<details> 
+<summary>  Text </summary> 
+
   - [Underline](https://github.com/uniqcle/CSS/wiki/text#underline)
   - [Alignment](https://github.com/uniqcle/CSS/wiki/text#alignment)
   - [Red Line](https://github.com/uniqcle/CSS/wiki/text#red-line)
@@ -29,9 +41,28 @@
   - [Letter Case](https://github.com/uniqcle/CSS/wiki/text#letter-case)
   - [Text Shadow](https://github.com/uniqcle/CSS/wiki/text#text-shadow)
   - [Word Wrap](https://github.com/uniqcle/CSS/wiki/text#word-wrap)
-* [Border](https://github.com/uniqcle/CSS/wiki/border)
+
+</details>
+
+<details> 
+<summary>  Border </summary> 
+
   - [Short Record](https://github.com/uniqcle/CSS/wiki/border#short-record)
   - [Border Width](https://github.com/uniqcle/CSS/wiki/border#border-width)
   - [Border Style](https://github.com/uniqcle/CSS/wiki/border#border-style)
   - [Border Color](https://github.com/uniqcle/CSS/wiki/border#border-color)
   - [Border Radius](https://github.com/uniqcle/CSS/wiki/border#border-radius)
+
+</details>
+
+<details> 
+<summary>  List Style </summary> 
+
+  - [Short List](https://github.com/uniqcle/CSS/wiki/List-style#short-list)
+  - [List Style Type](https://github.com/uniqcle/CSS/wiki/List-style#list-style-type)
+  - [List Style Position](https://github.com/uniqcle/CSS/wiki/List-style#list-style-position)
+  - [List Style Image](https://github.com/uniqcle/CSS/wiki/List-style#list-style-image)
+
+</details>
+
+ 
