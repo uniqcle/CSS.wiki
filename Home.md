@@ -245,3 +245,36 @@ a:visited:hover{ // При наведении на посещенную ссыл
    color: red; 
 }
 ```
+## Fonts
+### Including Fonts/Short
+```css
+@font-face{
+	font-family: "Open Sans"; 
+	src: url('../fonts/OpenSans.ttf');
+}
+
+
+sans-serif – без засечек
+serif – с засечками
+monospace - комьпютерные
+
+p
+{
+Font-family: Verdana, Tahoma, sans-serif;
+}
+```
+
+### Short Record
+```css
+p
+{
+Font-style: Italic; 
+Font-weight: bold; 
+Font-size: 18px; 
+Font-family: Tahoma; 
+```
+Или 
+```css
+font: [font-style] [font-weight] [font-size] [line-height][font-family]; 
+}
+```
