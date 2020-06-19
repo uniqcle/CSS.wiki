@@ -106,29 +106,37 @@ display:flex;            /* гибкий. Изменяет высоту и ши�
 
 Short Record
 ```css
-background: [background-color] [background-image] [background-repeat] [background-attachment] [background-position]
+background: [background-color] [background-image] [background-repeat] [background-attachment] [background-position];
 background: url("../image/tel.jpg") no-repeat fixed 0 220px; 
 ```
+
 ```css
-Background-color: #E9604E / transparent; //фоновый цвет | прозрачный.
+background-color: #E9604E / transparent; //фоновый цвет | прозрачный.
 ```
+
 ```css
 background-image: url(../images/template.png); 
 ```
+
 ```css
 background-repeat: no-repeat; 
 background-repeat: repeat-x; картинка повторяется по горизонтали
 background-repeat: repeat-y; картинка повторяется по вертикали
 ```
+
 ```css
 background-position: 2px 2px;
 ```
+
 ```css
 background-attachment: fixed; //закрепление
+```
+
 ```css
 background-size: cover | contain; cover- фон приспосабливается к ширине блока. 
 background-size: 1000px 800px; Работает после определения background.
 ```
+
 ```css
 background: none;  не будет никаких картинок.
 ```
