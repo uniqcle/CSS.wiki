@@ -1,5 +1,3 @@
-## Border
-
 ### Short Record
 ```css
 Border:  [border-width] [border-style] [border-color];  // для всех четырех сторон
