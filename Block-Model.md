@@ -29,12 +29,6 @@ min-width: 650px;
 max-width: 1100px;
 ```
 
-### ```overflow```
-
-```css
-overflow: hidden | auto | scroll | visible   /* что делать с контентом если он не помещается в блок. */
-```
-
 ###  ```display:block/inline-block```
 
 Свойство Display
@@ -102,6 +96,32 @@ display:flex;            /* гибкий. Изменяет высоту и ши�
 }
 ```
 
+### ```float```
+
+Обтекание
+
+```css
+float: right;  - обтекание
+```
+```css
+.pic
+{
+	border: 1px solid #000000;
+	float: right;
+}
+
+/ *.clear очистка обтекания. Создается пустой блок <div class =”clear”></div> с классом. */
+{
+	clear: both | left | right; 
+}
+```
+
+### ```overflow```
+
+```css
+overflow: hidden | auto | scroll | visible   /* что делать с контентом если он не помещается в блок. */
+```
+
 ### ```background```
 
 Short Record
@@ -162,33 +182,13 @@ resize: both/vertical/horizontal/none
 ```
 
 
-### Gradient
+### gradient
 ```css
 	background: -webkit-linear-gradient(10deg, #fff 10%, #000 80%);
 	/* 10 deg - наклон градиента */ 
 	/* #fff - первый цвет */
 	/* #000 - второй цвет цвет */
 	Проценты размытия
-```
-
-### ```float```
-
-Обтекание
-
-```css
-float: right;  - обтекание
-```
-```css
-.pic
-{
-	border: 1px solid #000000;
-	float: right;
-}
-
-/ *.clear очистка обтекания. Создается пустой блок <div class =”clear”></div> с классом. */
-{
-	clear: both | left | right; 
-}
 ```
 
 ### ```position:absolute/relative/fixed```
