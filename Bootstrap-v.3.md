@@ -431,8 +431,10 @@ a[data-toggle = "tooltip"] – для ссылок
 ```
 
 </details>
-```https://itchief.ru/bootstrap/popovers```
-```http://bootstrap-3.ru/javascript.php#```
+
+``` https://itchief.ru/bootstrap/popovers ```
+
+``` http://bootstrap-3.ru/javascript.php# ```
 
 ### Slider
 
