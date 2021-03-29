@@ -8,6 +8,7 @@ display: grid | inline-grid;
 grid-template-rows: 50px 100px; 
 grid-template-rows: minmax(100px, auto);
 grid-template-rows: repeat(4, 100px);
+grid-template-rows: minmax(120px, auto) repeat(2, 100px);
 
 /* grid-template-columns */ 
 grid-template-columns: 90px 50px 120px; 
