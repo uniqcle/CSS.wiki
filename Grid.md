@@ -30,10 +30,12 @@ grid-gap: 100px 1em
 ## Grid Items
 
 ```css
+/*
 .item {
   grid-column-start: <number> | <name> | span <number> | span <name> | auto;
   grid-column-end: <number> | <name> | span <number> | span <name> | auto;
   grid-row-start: <number> | <name> | span <number> | span <name> | auto;
   grid-row-end: <number> | <name> | span <number> | span <name> | auto;
 }
+*/ 
 ```
