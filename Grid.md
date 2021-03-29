@@ -1,9 +1,29 @@
 ## Parent
 
 ```css
+/* display */ 
 display: grid | inline-grid;
+
+/* grid-template-rows*/
 grid-template-rows: 50px 100px; 
+grid-template-rows: minmax(100px, auto);
+grid-template-rows: repeat(4, 100px);
+
+/* grid-template-columns */ 
 grid-template-columns: 90px 50px 120px; 
+grid-template-columns: 1fr 1fr 1fr; 
+grid-template-columns: 3rem 25% 1fr 2fr;
+grid-template-columns: minmax(auto, 50%) 1fr 3em;
+grid-template-columns: repeat(3, 1fr) | 30px repeat(3, 1fr) 30px
+
+/* grid gaps */
+grid-row-gap:    20px;
+grid-column-gap: 5rem;
+
+/* grid-gap is shorthand for grid-row-gap and grid-column-gap. */
+/* If two values are specified, the first represents grid-row-gap and the second grid-column-gap. */
+grid-gap: 100px 1em 
+
 ```
 
 ## Children
