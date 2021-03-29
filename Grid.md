@@ -39,3 +39,9 @@ grid-gap: 100px 1em
 }
 */ 
 ```
+.item{
+  grid-column-start: 1;
+  grid-column-end: span col4-start;
+  grid-row-start: 2;
+  grid-row-end: span 2;
+}
