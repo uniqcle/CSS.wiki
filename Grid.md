@@ -1,4 +1,4 @@
-## Parent
+## Grid Container
 
 ```css
 /* display */ 
@@ -27,4 +27,4 @@ grid-gap: 100px 1em
 
 ```
 
-## Children
+## Grid Items
