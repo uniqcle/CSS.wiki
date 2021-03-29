@@ -88,6 +88,17 @@
 
 </details> 
 
+
+<details> 
+<summary> Grid </summary> 
+
+  - [Parent](https://github.com/uniqcle/CSS/wiki/Grid#parent)
+  - [Child](https://github.com/uniqcle/CSS/wiki/Grid#child)
+
+</details>
+
+
+
 <details> 
 <summary> FlexBox </summary> 
 
