@@ -13,9 +13,11 @@ flex-wrap: nowrap/wrap/wrap-reverse/inherit/initial; /* Перенос блок�
 flex-flow: flex-direction / flex-wrap;
 ```
 ```css
+/* vertical */ 
 justify-content: center/flex-start/flex-end/space-around/space-between;
 ```
 ```css
+/* horizontal */ 
 align-items: center/flex-start/flex-end/center/stretch; 
 ```
 ```css
