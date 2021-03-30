@@ -24,7 +24,7 @@ grid-template-columns: minmax(auto, 50%) 1fr 3em;
 grid-template-columns: repeat(3, 1fr) | 30px repeat(3, 1fr) 30px
 ```
 
-#### ```grid gaps```
+#### ```grid-gap```
 
 ```css
 grid-row-gap:    20px;
