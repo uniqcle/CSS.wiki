@@ -31,17 +31,24 @@ grid-gap: 100px 1em
 
 ```css
 /*
-.item {
   grid-column-start: <number> | <name> | span <number> | span <name> | auto;
   grid-column-end: <number> | <name> | span <number> | span <name> | auto;
   grid-row-start: <number> | <name> | span <number> | span <name> | auto;
   grid-row-end: <number> | <name> | span <number> | span <name> | auto;
-}
 */ 
 .item{
   grid-column-start: 1;
   grid-column-end: span col4-start;
   grid-row-start: 2;
   grid-row-end: span 2;
+}
+
+/* Shorthand for grid-column-start + grid-column-end, and grid-row-start + grid-row-end, respectively.
+  grid-column: <start-line> / <end-line> | <start-line> / span <value>;
+  grid-row: <start-line> / <end-line> | <start-line> / span <value>;
+*/ 
+.item {
+  grid-column: 2 / 4;
+  grid-row: 1 / 4;
 }
 ```
