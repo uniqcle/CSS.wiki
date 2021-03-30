@@ -3,7 +3,6 @@
 #### ```grid```
 
 ```css
-/* display */ 
 display: grid | inline-grid;
 ```
 
@@ -31,13 +30,11 @@ grid-template: none | <grid-template-rows> / <grid-template-columns>;
 
 ```css
 /*
-.container {
-  /* standard */
-  gap: <grid-row-gap> <grid-column-gap>;
+/* standard */
+gap: <grid-row-gap> <grid-column-gap>;
 
-  /* old */
-  grid-gap: <grid-row-gap> <grid-column-gap>;
-}
+/* old */
+grid-gap: <grid-row-gap> <grid-column-gap>;
 */ 
 .container {
   grid-template-columns: 100px 50px 100px;
