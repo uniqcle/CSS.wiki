@@ -27,6 +27,21 @@ grid-template-columns: repeat(3, 1fr) | 30px repeat(3, 1fr) 30px
 #### ```grid-gap```
 
 ```css
+/*
+.container {
+  /* standard */
+  gap: <grid-row-gap> <grid-column-gap>;
+
+  /* old */
+  grid-gap: <grid-row-gap> <grid-column-gap>;
+}
+*/ 
+.container {
+  grid-template-columns: 100px 50px 100px;
+  grid-template-rows: 80px auto 80px; 
+  gap: 15px 10px;
+}
+
 grid-row-gap:    20px;
 grid-column-gap: 5rem;
 
