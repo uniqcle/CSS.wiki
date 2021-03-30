@@ -38,7 +38,7 @@ grid-gap: 100px 1em
 
 ## Grid Items
 
-#### ```grid-column-start```
+#### ```grid-row/grid-column```
 
 ```css
 /*
