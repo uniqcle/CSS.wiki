@@ -1,9 +1,15 @@
 ## Grid Container
 
+#### ```grid```
+
 ```css
 /* display */ 
 display: grid | inline-grid;
+```
 
+#### ```grid-template-rows/grid-template-column```
+
+```css
 /* grid-template-rows*/
 grid-template-rows: 50px 100px; 
 grid-template-rows: minmax(100px, auto);
@@ -16,8 +22,11 @@ grid-template-columns: 1fr 1fr 1fr;
 grid-template-columns: 3rem 25% 1fr 2fr;
 grid-template-columns: minmax(auto, 50%) 1fr 3em;
 grid-template-columns: repeat(3, 1fr) | 30px repeat(3, 1fr) 30px
+```
 
-/* grid gaps */
+#### ```grid gaps```
+
+```css
 grid-row-gap:    20px;
 grid-column-gap: 5rem;
 
@@ -28,6 +37,8 @@ grid-gap: 100px 1em
 ```
 
 ## Grid Items
+
+#### ```grid-column-start```
 
 ```css
 /*
