@@ -92,8 +92,8 @@
 <details> 
 <summary> Grid </summary> 
 
-  - [Parent](https://github.com/uniqcle/CSS/wiki/Grid#parent)
-  - [Child](https://github.com/uniqcle/CSS/wiki/Grid#child)
+  - [Container](https://github.com/uniqcle/CSS/wiki/Grid#grid-container)
+  - [Items](https://github.com/uniqcle/CSS/wiki/Grid#grid-items)
 
 </details>
 
