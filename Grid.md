@@ -29,7 +29,6 @@ grid-template: none | <grid-template-rows> / <grid-template-columns>;
 #### ```grid-gap```
 
 ```css
-/*
 /* standard */
 gap: <grid-row-gap> <grid-column-gap>;
 
