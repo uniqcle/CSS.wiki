@@ -50,16 +50,12 @@ grid-column-gap: 5rem;
 grid-gap: 100px 1em 
 ```
 
-#### ```justify-items```
+#### ```justify-items``` horizontal / ```align-items``` vertical
 
 ```css
 .container {
   justify-items: start | end | center | stretch;
 }
-```
-#### ```align-items```
-
-```css
 .container {
   align-items: start | end | center | stretch;
 }
@@ -69,6 +65,22 @@ grid-gap: 100px 1em
 
 ```css
 /* <align-items> / <justify-items> */ 
+```
+
+#### ```justify-content``` / ```align-content``` 
+```css
+.container {
+  justify-content: start | end | center | stretch | space-around | space-between | space-evenly;    
+}
+.container {
+  align-content: start | end | center | stretch | space-around | space-between | space-evenly;    
+}
+```
+
+#### ```place-content```
+
+```css
+/* <align-content> / <justify-content> */ 
 ```
 
 ## Grid Items
