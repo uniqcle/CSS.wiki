@@ -63,3 +63,33 @@ grid-gap: 100px 1em
   grid-row: 1 / 4;
 }
 ```
+
+#### ```grid-area```
+
+```css
+/*
+.item {
+  grid-area: <name> | <row-start> / <column-start> / <row-end> / <column-end>;
+}
+*/
+.item-d {
+  grid-area: header;
+}
+.item-d {
+  grid-area: 1 / col4-start / last-line / 6;
+}
+```
+
+#### ```justify-self (horizontal) /align-self (vertical)```
+
+```css
+justify-self aligns a grid item inside a cell along the inline (row) axis 
+.item {
+  justify-self: start | end | center | stretch;
+}
+
+align-self aligns a grid item inside a cell along the block (column) axis 
+.item {
+  align-self: start | end | center | stretch;
+}
+```
