@@ -48,7 +48,27 @@ grid-column-gap: 5rem;
 /* grid-gap is shorthand for grid-row-gap and grid-column-gap. */
 /* If two values are specified, the first represents grid-row-gap and the second grid-column-gap. */
 grid-gap: 100px 1em 
+```
 
+#### ```justify-items```
+
+```css
+.container {
+  justify-items: start | end | center | stretch;
+}
+```
+#### ```align-items```
+
+```css
+.container {
+  align-items: start | end | center | stretch;
+}
+```
+
+#### ```place-items```
+
+```css
+/* <align-items> / <justify-items> */ 
 ```
 
 ## Grid Items
