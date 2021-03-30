@@ -34,7 +34,7 @@ gap: <grid-row-gap> <grid-column-gap>;
 
 /* old */
 grid-gap: <grid-row-gap> <grid-column-gap>;
-*/ 
+
 .container {
   grid-template-columns: 100px 50px 100px;
   grid-template-rows: 80px auto 80px; 
