@@ -83,12 +83,12 @@ grid-gap: 100px 1em
 #### ```justify-self (horizontal) /align-self (vertical)```
 
 ```css
-justify-self aligns a grid item inside a cell along the inline (row) axis 
+/* justify-self aligns a grid item inside a cell along the inline (row) axis */
 .item {
   justify-self: start | end | center | stretch;
 }
 
-align-self aligns a grid item inside a cell along the block (column) axis 
+/* align-self aligns a grid item inside a cell along the block (column) axis */
 .item {
   align-self: start | end | center | stretch;
 }
