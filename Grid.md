@@ -93,3 +93,18 @@ grid-gap: 100px 1em
   align-self: start | end | center | stretch;
 }
 ```
+
+#### ```place-self```
+
+```css
+/* place-self sets both the align-self and justify-self properties in a single declaration. 
+auto – The “default” alignment for the layout mode.
+<align-self> / <justify-self> – The first value sets align-self, the second value justify-self. If the second value is omitted, the first value is assigned to both properties.
+*/ 
+.item-a {
+  place-self: center;
+}
+.item-a {
+  place-self: center stretch;
+}
+```
