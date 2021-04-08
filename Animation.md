@@ -1,6 +1,6 @@
 * ### ```transform```  
-  - ```translate(x,y)```
-  - ```translateX(value)```
+  - ```translate(x,y)``` Сдвиг по горизонтали/по вертикали
+  - ```translateX(value)``` Сдвиг по горизонтали
 
 ### ```transform:translateX(value)```
 
