@@ -2,6 +2,7 @@
   - ```translate(x,y)```, [```translateX(value)```](https://github.com/uniqcle/CSS/wiki/Animation#transformtranslatexvalue), 
   - [```rotation(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
+  - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
 * ```transition```
 * ```animation```
 
@@ -40,4 +41,14 @@
    -ms-transform: scale(1.5);  /* IE 9 */
      transform: scale(1.5);  /* Modern Browsers */   
 ```
- 
+
+#### ```skew(x,y)```
+
+> Наклон блока
+
+```css
+-webkit-transform: skew(-40deg, 15deg);  /* Chrome, Safari, Opera */
+ -moz-transform: skew(-40deg, 15deg);  /* Firefox */
+   -ms-transform: skew(-40deg, 15deg);  /* IE 9 */
+     transform: skew(-40deg, 15deg);  /* Modern Browsers */  
+``` 
