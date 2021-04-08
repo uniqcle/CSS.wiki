@@ -82,9 +82,6 @@
   - [gradient](https://github.com/uniqcle/CSS/wiki/Block-Model#gradient)
   - [position](https://github.com/uniqcle/CSS/wiki/Block-Model#positionabsoluterelativefixed)
   - [z-index](https://github.com/uniqcle/CSS/wiki/Block-Model#z-index)
-  - [transform](https://github.com/uniqcle/CSS/wiki/Block-Model#transform-rotate--translate--scale--skew--matrix)
-  - [-webkit-transition](https://github.com/uniqcle/CSS/wiki/Block-Model#-webkit-transition)
-  - [Animation](https://github.com/uniqcle/CSS/wiki/Block-Model#animation)
 
 </details> 
 
@@ -92,7 +89,7 @@
 <details> 
 <summary>  Animation </summary> 
 
-https://github.com/uniqcle/CSS/wiki/Animation
+  - [Animation](https://github.com/uniqcle/CSS/wiki/Animation)
 
 </details>
 
