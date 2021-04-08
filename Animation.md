@@ -2,7 +2,7 @@
   - ```translate(x,y)``` Сдвиг по горизонтали/по вертикали
   - [```translateX(value)```](https://github.com/uniqcle/CSS/wiki/Animation#transformtranslatexvalue) Сдвиг по горизонтали
 
-### ```translate(x,y)```
+### ```transform:translate(x,y)```
 
 ```css
 -webkit-transform: translate(200px, 50px);  /* Chrome, Safari, Opera */
