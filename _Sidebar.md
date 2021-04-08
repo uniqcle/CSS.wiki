@@ -90,6 +90,13 @@
 
 
 <details> 
+<summary>  Animation </summary> 
+
+https://github.com/uniqcle/CSS/wiki/Animation
+
+</details>
+
+<details> 
 <summary> Grid </summary> 
 
   - [Container](https://github.com/uniqcle/CSS/wiki/Grid#grid-container)
