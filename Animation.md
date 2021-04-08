@@ -1,10 +1,13 @@
 * ```transform:```  
   - ```translate(x,y)```, [```translateX(value)```](https://github.com/uniqcle/CSS/wiki/Animation#transformtranslatexvalue), 
   - [```rotation(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
+  - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
 * ```transition```
 * ```animation```
 
 #### ```transform:translate()``` 
+
+> сдвиг по горизонтали/вертикали
 
 ```css
 /* transform:translate(x,y)  Сдвиг по горизонтали/по вертикали */
@@ -18,11 +21,25 @@
 
 
 #### ```transform: rotate(value)```
+
+> поворот по часовой стрелке
+
 ```css
 /* transform: rotate(value) */
 -webkit-transform: rotate(30deg);  /* Chrome, Safari, Opera */
  -moz-transform: rotate(30deg);  /* Firefox */
    -ms-transform: rotate(30deg);  /* IE 9 */
      transform: rotate(30deg);  /* Standard syntax */ 
+```
+
+#### ```transform: scale()```
+
+> уменьшение/увеличение масштаба
+
+```css
+-webkit-transform: scale(1.5);  /* Chrome, Safari, Opera */
+ -moz-transform: scale(1.5);  /* Firefox */
+   -ms-transform: scale(1.5);  /* IE 9 */
+     transform: scale(1.5);  /* Modern Browsers */   
 ```
  
