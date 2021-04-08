@@ -1,3 +1,6 @@
+* ```transform```  
+  - ```translate(x,y)```
+  - ```translateX(value)```
 
 ### ```transform: rotate() / translate() / scale() / skew() / matrix()```
 
