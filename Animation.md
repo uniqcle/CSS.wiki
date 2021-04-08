@@ -8,6 +8,8 @@
 
 #### ```transform:translate()``` 
 
+[transform in action](https://codepen.io/nazarelen/pen/EaNbLX)
+
 > сдвиг по горизонтали/вертикали
 
 ```css
