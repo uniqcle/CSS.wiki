@@ -4,7 +4,7 @@
 * ```transition```
 * ```animation```
 
-### ```transform:translate()``` 
+#### ```transform:translate()``` 
 
 ```css
 /* transform:translate(x,y)  Сдвиг по горизонтали/по вертикали */
@@ -14,8 +14,11 @@
      transform: translate(200px, 50px);  /* Standard syntax */  
 
 /* transform:translateX(value) */
+```
 
 
+#### ```transform: rotate(value)```
+```css
 /* transform: rotate(value) */
 -webkit-transform: rotate(30deg);  /* Chrome, Safari, Opera */
  -moz-transform: rotate(30deg);  /* Firefox */
