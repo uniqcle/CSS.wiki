@@ -2,7 +2,7 @@
   - ```translate(x,y)```, [```translateX(value)```](https://github.com/uniqcle/CSS/wiki/Animation#transformtranslatexvalue), 
   - [```rotation(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
-  - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
+  - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#skewxy) 
 * ```transition```
 * ```animation```
 
