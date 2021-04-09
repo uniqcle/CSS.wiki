@@ -1,5 +1,5 @@
 * ```transform:```  
-  - ```translate(x,y)```
+  - [```translate(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#transformtranslate)
   - [```rotation(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#skewxy) 
