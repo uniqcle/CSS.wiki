@@ -8,7 +8,7 @@
   - ```transition-delay```
   - ```transition-duration```
   - ```transition-timing-function```
-  - ```shorthand transition```
+  - shorthand ```transition```
 
 * ```animation```
 
