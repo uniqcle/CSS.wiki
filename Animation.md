@@ -197,3 +197,36 @@ transition-timing-function: ease-in, ease, linear;
   }
 }
 ```
+
+<details>
+<summary> Multiple animations </summary> 
+
+```js
+div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  animation : 
+    example 10s ease infinite alternate, 
+    test 15s linear infinite alternate;
+    
+}
+
+@keyframes example {
+  0%   {background-color: red;}
+  25%  {background-color: yellow;}
+  50%  {background-color: blue;}
+  100% {background-color: green;}
+}
+
+@keyframes test {
+  0%   {background-color: black;}
+  25%  {background-color: orange;}
+  50%  {background-color: black;}
+  100% {background-color: green;}
+}
+```
+
+</details> 
+
+
