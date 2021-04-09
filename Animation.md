@@ -3,7 +3,7 @@
   - [```rotation(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#skewxy) 
-* [```transition```](https://github.com/uniqcle/CSS/wiki/Animation#transition)
+* [```transition:```](https://github.com/uniqcle/CSS/wiki/Animation#transition)
   - ```transition-property```
   - ```transition-delay```
   - ```transition-duration```
