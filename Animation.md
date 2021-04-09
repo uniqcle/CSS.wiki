@@ -123,4 +123,25 @@ transition-timing-function: ease | ease-in | ease-out | ease-in-out | linear |  
 
 #### Shorthand ```transition```
 
-```transition: [ none | <transition-property> ] || <transition-duration> || <transition-timing-function> || <transition-delay>```
+```transition: transition-property transition-duration transition-timing-function transition-delay;```
+
+> by default
+
+```css
+div {transition: all 1s ease 0s;}
+```
+
+> some properties 
+
+```css
+div {transition: background 0.3s ease, color 0.2s linear;}
+
+/* or */ 
+
+div {
+transition-property: height, width, background-color;
+transition-duration: 3s;
+transition-timing-function: ease-in, ease, linear;
+}
+```
+
