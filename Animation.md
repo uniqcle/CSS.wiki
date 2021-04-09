@@ -4,6 +4,12 @@
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#skewxy) 
 * ```transition```
+  - ```transition-delay```
+  - ```transition-duration```
+  - ```transition-property```
+  - ```transition-timing-function```
+  - ```shorthand transition```
+
 * ```animation```
 
 #### ```transform:translate()``` 
