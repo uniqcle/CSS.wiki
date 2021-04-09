@@ -123,5 +123,4 @@ transition-timing-function: ease | ease-in | ease-out | ease-in-out | linear |  
 
 #### Shorthand ```transition```
 
-<переход> = [ none | <transition-property> ] || <transition-duration> ||
-<transition-timing-function> || <transition-delay>
+```<переход> = [ none | <transition-property> ] || <transition-duration> || <transition-timing-function> || <transition-delay>```
