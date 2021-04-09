@@ -10,7 +10,7 @@
   - [```transition-timing-function```](https://github.com/uniqcle/CSS/wiki/Animation#transition-timing-function)
   - shorthand [```transition```](https://github.com/uniqcle/CSS/wiki/Animation#shorthand-transition)
 
-* ```animation```
+* [```animation```](https://github.com/uniqcle/CSS/wiki/Animation#animation)
 
 #### ```transform:translate()``` 
 
