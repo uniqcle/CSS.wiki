@@ -4,11 +4,11 @@
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#skewxy) 
 * [```transition:```](https://github.com/uniqcle/CSS/wiki/Animation#transition)
-  - ```transition-property```
+  - [```transition-property```](https://github.com/uniqcle/CSS/wiki/Animation#transition-property)
   - ```transition-delay```
-  - ```transition-duration```
-  - ```transition-timing-function```
-  - shorthand ```transition```
+  - [```transition-duration```](https://github.com/uniqcle/CSS/wiki/Animation#transition-duration)
+  - [```transition-timing-function```](https://github.com/uniqcle/CSS/wiki/Animation#transition-timing-function)
+  - shorthand [```transition```](https://github.com/uniqcle/CSS/wiki/Animation#shorthand-transition)
 
 * ```animation```
 
