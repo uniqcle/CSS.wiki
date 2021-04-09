@@ -63,8 +63,28 @@
 
 ### ```transition```
 
+Смена свойств происходит при наступлении определенного события, которое описывается соответствующим псевдоклассом. Чаще всего используется псевдокласс ```:hover```
+
+```css
+button{
+    ...
+    transform: translateX(-500%); 
+    transition-property: transform, background-color; 
+    transition-duration: 1s; 
+    transition-timing-function: linear;
+}
+
+button.active{
+    transform: translateX(-100%); 
+    background-color: orange; 
+}
 ```
-Смена свойств происходит при наступлении определенного события, которое описывается соответствующим псевдоклассом. Чаще всего используется псевдокласс :hover.
+```js
+const btn = document.getElementById("btn"); 
+
+btn.addEventListener('click', ()=> {
+    btn.classList.toggle('active')
+})
 ```
 
 
