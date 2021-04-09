@@ -4,9 +4,9 @@
   - [```scale(value)```](https://github.com/uniqcle/CSS/wiki/Animation#rotatevalue) 
   - [```skew(x,y)```](https://github.com/uniqcle/CSS/wiki/Animation#skewxy) 
 * ```transition```
+  - ```transition-property```
   - ```transition-delay```
   - ```transition-duration```
-  - ```transition-property```
   - ```transition-timing-function```
   - ```shorthand transition```
 
@@ -60,3 +60,68 @@
    -ms-transform: skew(-40deg, 15deg);  /* IE 9 */
      transform: skew(-40deg, 15deg);  /* Modern Browsers */  
 ``` 
+
+### ```transition```
+
+Свойство transition является универсальным: в нем можно записать значения для четырех отдельных свойств сразу. 
+
+transition-property — указывает, для какого стиля будет действовать переход;
+transition-duration — определяет длительность анимации;
+transition-timing-function — скорость хода анимации;
+transition-delay — время ожидания перед началом перехода.
+
+#### ```transition-property```
+
+> Содержит название CSS-свойств, к которым будет применен эффект перехода.
+
+```css
+div {
+width: 100px;
+transition-property: width, orange;
+}
+div:hover {
+width: 300px;
+color: orange; 
+}
+```
+
+#### ```transition-duration```
+
+> Длительность перехода. Время перехода указывается в секундах или миллисекундах, например, 2s или 5ms.
+
+```css
+button{
+    ...
+    transform: translateX(-500%); 
+    transition-property: transform, background-color; 
+    transition-duration: 0.2s; 
+}
+
+button:hover{
+    transform: translateX(-100%); 
+    background-color: orange; 
+}
+```
+
+> Своя скорость для каждого свойства 
+
+```css
+transition-property: color, background-color, letter-spacing;
+transition-duration: 1s, .5s, 2s;
+```
+
+#### ```transition-timing-function```
+
+> функция перехода
+
+```css
+transition-timing-function: ease | ease-in | ease-out | ease-in-out | linear |  step-start | step-end | steps | cubic-bezier
+```
+
+```https://codepen.io/nazarelen/pen/JobJNy```  ```https://easings.net/```
+
+
+#### Shorthand ```transition```
+
+<переход> = [ none | <transition-property> ] || <transition-duration> ||
+<transition-timing-function> || <transition-delay>
