@@ -21,7 +21,7 @@
   - [```animation-direction```]()
   - [```animation-fill-mode```]()
   - [```animation-play-state```]()
-  - [shorthand ```animation```]()
+  - [shorthand ```animation```](https://github.com/uniqcle/CSS/wiki/Animation#shorthand-animation)
 
 ### transform
 
