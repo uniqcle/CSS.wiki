@@ -14,7 +14,7 @@
 
 #### ```transform:translate()``` 
 
-[transform in action](https://codepen.io/nazarelen/pen/EaNbLX)
+```https://html5book.ru/css3-transform/```
 
 > сдвиг по горизонтали/вертикали
 
@@ -62,6 +62,8 @@
 ``` 
 
 ### ```transition```
+
+```https://html5book.ru/css3-transition/```
 
 Смена свойств происходит при наступлении определенного события, которое описывается соответствующим псевдоклассом. Чаще всего используется псевдокласс ```:hover```
 
@@ -164,6 +166,10 @@ transition-timing-function: ease-in, ease, linear;
 ```
 
 #### ```animation```
+
+```https://html5book.ru/css3-animation/```
+```https://www.tutorialrepublic.com/css-tutorial/css3-animations.php```
+
 
 ```css
 .element {
