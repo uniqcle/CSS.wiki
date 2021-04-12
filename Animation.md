@@ -249,3 +249,15 @@ div {
 </details> 
 
 
+```animation-name```
+
+```css
+/* Single animation */
+animation-name: none;
+animation-name: test_05;
+animation-name: -specific;
+
+/* Multiple animations */
+animation-name: test1;
+animation-name: test1, animation4;
+```
