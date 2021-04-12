@@ -249,7 +249,7 @@ div {
 </details> 
 
 
-```animation-name```
+#### ```animation-name```
 
 ```css
 /* Single animation */
