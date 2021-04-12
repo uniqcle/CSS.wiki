@@ -390,3 +390,20 @@ animation-name: test1, animation4;
 ```
 
 </details>
+
+```css
+.parent:hover .active{
+        animation: 1s ease 10ms 2 reverse both running stretch; 
+}
+
+@keyframes stretch{
+    from {
+        background-color: green; 
+        transform: translateX(0%); 
+    }
+    to {
+        background-color: red; 
+        transform: translateX(100%);
+    }
+}
+```
