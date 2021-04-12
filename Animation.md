@@ -13,6 +13,13 @@
 * [```animation```](https://github.com/uniqcle/CSS/wiki/Animation#animation)
 
 ### transform
+  - [```animation-name```]()
+  - [```animation-name```]()
+  - [```animation-name```]()
+
+
+свойство animation это короткая запись для animation-name, animation-duration, animation-timing-function, animation-delay, animation-iteration-count, animation-direction, animation-fill-mode и animation-play-state.
+
 
 #### ```transform:translate()``` 
 
