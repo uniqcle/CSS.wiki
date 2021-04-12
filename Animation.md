@@ -13,14 +13,6 @@
 
 
 #### [```animation```](https://github.com/uniqcle/CSS/wiki/Animation#animation)
-  - [```animation-name```]()
-  - [```animation-duration```]()
-  - [```animation-timing-function```]()
-  - [```animation-delay```]()
-  - [```animation-iteration-count```]()
-  - [```animation-direction```]()
-  - [```animation-fill-mode```]()
-  - [```animation-play-state```]()
   - [shorthand ```animation```](https://github.com/uniqcle/CSS/wiki/Animation#shorthand-animation)
 
 ### transform
