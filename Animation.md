@@ -10,16 +10,19 @@
   - [```transition-timing-function```](https://github.com/uniqcle/CSS/wiki/Animation#transition-timing-function)
   - shorthand [```transition```](https://github.com/uniqcle/CSS/wiki/Animation#shorthand-transition)
 
-* [```animation```](https://github.com/uniqcle/CSS/wiki/Animation#animation)
+
+### [```animation```](https://github.com/uniqcle/CSS/wiki/Animation#animation)
+  - [```animation-name```]()
+  - [```animation-duration```]()
+  - [```animation-timing-function```]()
+  - [```animation-delay```]()
+  - [```animation-iteration-count```]()
+  - [```animation-direction```]()
+  - [```animation-fill-mode```]()
+  - [```animation-play-state```]()
+  - [shorthand ```animation```]()
 
 ### transform
-  - [```animation-name```]()
-  - [```animation-name```]()
-  - [```animation-name```]()
-
-
-свойство animation это короткая запись для animation-name, animation-duration, animation-timing-function, animation-delay, animation-iteration-count, animation-direction, animation-fill-mode и animation-play-state.
-
 
 #### ```transform:translate()``` 
 
