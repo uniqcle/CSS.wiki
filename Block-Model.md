@@ -173,6 +173,8 @@ display:none;  /* Скрывает даже контент */
 box-shadow: 5px 5px 20px blue; /*  по оси x / по оси y / размытость / цвет тени */
 ```
 
+```https://active-vision.ru/icon/box-shadow/```
+
 ### ```resize```
 
 Изменение блока
