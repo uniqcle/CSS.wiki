@@ -42,3 +42,24 @@ List-style-position:  outside | inside;
 List-style-image: url ("../image/arrow.png"); 
 ```
 
+```css
+.page-header-list li{
+    margin-bottom: 10px; 
+    position: relative; 
+    padding: 0 0 0 20px; 
+    box-sizing: border-box;
+}
+
+.page-header-list li::before{
+    content: ""; 
+    display: block; 
+    width: 16px; 
+    height: 13px; 
+    box-sizing: border-box;
+    position: absolute; 
+    top: 5px; 
+    left: 0; 
+    background-image: url('../img/Vector.svg');
+    background-size: contain; 
+}
+```
