@@ -311,6 +311,8 @@ col-md-pull-*    справа <- налево
 
 </details>
 
+```https://codepen.io/NielsVoogt/pen/XWjPdjO```
+
 ### Tabs
 
 <details> 
