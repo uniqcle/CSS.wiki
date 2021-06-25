@@ -42,6 +42,9 @@ List-style-position:  outside | inside;
 List-style-image: url ("../image/arrow.png"); 
 ```
 
+<details>
+<summary> Стилизация иконок li before/after </summary>
+
 ```css
 .page-header-list li{
     margin-bottom: 10px; 
@@ -104,3 +107,5 @@ List-style-image: url ("../image/arrow.png");
     background-size: contain; 
 }
 ```
+
+</details>
