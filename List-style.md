@@ -67,6 +67,8 @@ List-style-image: url ("../image/arrow.png");
 }
 ```
 
+> еще варик
+
 ```css
 .footer-ul{
     list-style-type: none; 
