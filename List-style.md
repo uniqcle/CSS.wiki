@@ -63,3 +63,44 @@ List-style-image: url ("../image/arrow.png");
     background-size: contain; 
 }
 ```
+
+```css
+.footer-ul{
+    list-style-type: none; 
+    display: flex; 
+    flex-direction: column;
+    min-height: 250px;
+}
+
+.footer-ul li{
+    position: relative; 
+    margin-bottom: 30px; 
+}
+
+.footer-ul li:nth-child(1)::before{
+    content: ""; 
+    display: block; 
+    width: 20px; 
+    height: 20px; 
+    box-sizing: border-box; 
+    position: absolute; 
+    top: 0; 
+    left: -25px; 
+    background-image: url('../img/skype.svg');
+    background-size: contain; 
+}
+ 
+ 
+.footer-ul li:nth-child(2)::before{
+    content: ""; 
+    display: block; 
+    width: 20px; 
+    height: 20px; 
+    box-sizing: border-box; 
+    position: absolute; 
+    top: 0; 
+    left: -25px; 
+    background-image: url('../img/icq.svg');
+    background-size: contain; 
+}
+```
