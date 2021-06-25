@@ -1,3 +1,6 @@
+<details>
+<summary> Шаблон формы HTML5 </summary>
+
 ```html
 <head>
     <meta http-equiv="Cache-Control" content="no-cache">
@@ -136,3 +139,44 @@
 
 </html>
 ```
+
+</details>
+
+
+<details>
+<summary> Стилизация checkbox </summary>
+
+```html
+    <input id="exmaple" type="checkbox">
+    <label for="exmaple">Зеленый</label>
+```
+
+```css
+input {
+  display: none;
+}
+
+label {
+  margin: 0 0 0 20px;
+  position: relative;
+}
+
+label:before {
+  content: "";
+  display: block;
+  width: 10px;
+  height: 10px;
+  border: 1px solid black;
+  position: absolute;
+  top: 3px;
+  left: -16px;
+  -webkit-background-size: cover;
+  background-size: cover;
+}
+
+input[type="checkbox"]:checked ~ label:before {
+  background-image: url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Flat_tick_icon.svg/1200px-Flat_tick_icon.svg.png');
+}
+```
+
+</details>
