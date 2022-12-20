@@ -5,16 +5,13 @@
   - [```grid-template-rows```]()
 
 ### items
-* 
+ 
 
 ### container
-
 
 ```css
 display: grid | inline-grid;
 ```
-
-s/grid-template-column```
 
 ###  ```grid-template```
 
