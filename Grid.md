@@ -37,11 +37,14 @@ grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
 grid-template-columns: minmax(auto, 50%) 1fr 3em;
 grid-template-columns: minmax(200px, 1fr) minmax(450px, 1fr);
 grid-template-columns: minmax(min-content, max-content) minmax(min-content, max-content); 
- 
+
+/* [name] */ 
+grid-template-columns: [left-column] 1fr [center-column] 1fr [right-column] 1fr; 
 ```
 
+#### grid-template-rows 
+
 ```css
-/* grid-template-rows*/
 grid-template-rows: 50px 100px; 
 grid-template-rows: minmax(100px, auto);
 grid-template-rows: repeat(4, 100px);
@@ -58,29 +61,17 @@ gap: <grid-row-gap> <grid-column-gap>;
 /* old */
 grid-gap: <grid-row-gap> <grid-column-gap>;
 
-.container {
-  grid-template-columns: 100px 50px 100px;
-  grid-template-rows: 80px auto 80px; 
-  gap: 15px 10px;
-}
-
+gap: 15px 10px;
 grid-row-gap:    20px;
 grid-column-gap: 5rem;
-
-/* grid-gap is shorthand for grid-row-gap and grid-column-gap. */
-/* If two values are specified, the first represents grid-row-gap and the second grid-column-gap. */
-grid-gap: 100px 1em 
 ```
 
 #### ```justify-items``` horizontal / ```align-items``` vertical
 
 ```css
-.container {
-  justify-items: start | end | center | stretch;
-}
-.container {
-  align-items: start | end | center | stretch;
-}
+justify-items: start | end | center | stretch;
+align-items: start | end | center | stretch;
+ 
 ```
 
 #### ```place-items```
