@@ -51,6 +51,17 @@ grid-template-rows: repeat(4, 100px);
 grid-template-rows: minmax(120px, auto) repeat(2, 100px);
 ```
 
+#### ```grid-template-areas```
+
+```css
+grid-template-columns: repeat(3, 1fr); 
+grid-template-rows: repeat(3, 1fr); 
+grid-template-areas: "header header header"
+                      "nav main main"
+                      "footer footer footer"; 
+/* для item */ 
+grid-area: header; 
+```
 
 #### ```grid-gap```
 
