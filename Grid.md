@@ -49,7 +49,7 @@ grid-template-rows: 50px 100px;
 grid-template-rows: minmax(100px, auto);
 grid-template-rows: repeat(4, 100px);
 grid-template-rows: minmax(120px, auto) repeat(2, 100px);
-
+```
 
 
 #### ```grid-gap```
@@ -71,30 +71,14 @@ grid-column-gap: 5rem;
 ```css
 justify-items: start | end | center | stretch;
 align-items: start | end | center | stretch;
- 
-```
-
-#### ```place-items```
-
-```css
-/* <align-items> / <justify-items> */ 
 ```
 
 #### ```justify-content``` / ```align-content``` 
 ```css
-.container {
-  justify-content: start | end | center | stretch | space-around | space-between | space-evenly;    
-}
-.container {
-  align-content: start | end | center | stretch | space-around | space-between | space-evenly;    
-}
+justify-content: start | end | center | stretch | space-around | space-between | space-evenly;    
+align-content: start | end | center | stretch | space-around | space-between | space-evenly;    
 ```
 
-#### ```place-content```
-
-```css
-/* <align-content> / <justify-content> */ 
-```
 
 ### items
 
@@ -107,21 +91,13 @@ align-items: start | end | center | stretch;
   grid-row-start: <number> | <name> | span <number> | span <name> | auto;
   grid-row-end: <number> | <name> | span <number> | span <name> | auto;
 */ 
-.item{
-  grid-column-start: 1;
-  grid-column-end: span col4-start;
-  grid-row-start: 2;
-  grid-row-end: span 2;
-}
 
-/* Shorthand for grid-column-start + grid-column-end, and grid-row-start + grid-row-end, respectively.
-  grid-column: <start-line> / <end-line> | <start-line> / span <value>;
-  grid-row: <start-line> / <end-line> | <start-line> / span <value>;
-*/ 
-.item {
-  grid-column: 2 / 4;
-  grid-row: 1 / 4;
-}
+grid-column-start: 1; 
+grid-column-end: -2; /* с конца */  
+
+grid-column: 1 / -2;
+grid-row: 1 / 4;
+grid-column: left-column / right-column;
 ```
 
 #### ```grid-area```
