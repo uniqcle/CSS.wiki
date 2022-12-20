@@ -79,7 +79,6 @@ justify-content: start | end | center | stretch | space-around | space-between |
 align-content: start | end | center | stretch | space-around | space-between | space-evenly;    
 ```
 
-
 ### items
 
 #### ```grid-row/grid-column```
@@ -100,6 +99,14 @@ grid-row: 1 / 4;
 grid-column: left-column / right-column;
 ```
 
+#### ```justify-self```/ ```align-self``` 
+
+```css
+justify-self: start | end | center | stretch; /* horizontal */ 
+align-self: start | end | center | stretch;   /* vertical */ 
+```
+
+
 #### ```grid-area```
 
 ```css
@@ -113,20 +120,6 @@ grid-column: left-column / right-column;
 }
 .item-d {
   grid-area: 1 / col4-start / last-line / 6;
-}
-```
-
-#### ```justify-self``` horizontal / ```align-self``` vertical
-
-```css
-/* justify-self aligns a grid item inside a cell along the inline (row) axis */
-.item {
-  justify-self: start | end | center | stretch;
-}
-
-/* align-self aligns a grid item inside a cell along the block (column) axis */
-.item {
-  align-self: start | end | center | stretch;
 }
 ```
 
