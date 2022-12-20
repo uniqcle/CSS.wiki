@@ -3,6 +3,7 @@
 * short [```grid-template```]() 
   - [```grid-template-columns```]()
   - [```grid-template-rows```]()
+* [```grid-template-areas```]()
 
 ### items
  
