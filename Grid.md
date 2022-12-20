@@ -1,21 +1,30 @@
-## Grid Container
+### container 
 
-#### ```grid```
+* short [```grid-template```]() 
+  - [```grid-template-columns```]()
+  - [```grid-template-rows```]()
+
+### items
+* 
+
+### container
+
 
 ```css
 display: grid | inline-grid;
 ```
 
-#### ```grid-template-rows/grid-template-column```
+s/grid-template-column```
+
+###  ```grid-template```
 
 ```css
-/* grid-template-rows*/
-grid-template-rows: 50px 100px; 
-grid-template-rows: minmax(100px, auto);
-grid-template-rows: repeat(4, 100px);
-grid-template-rows: minmax(120px, auto) repeat(2, 100px);
+grid-template: none | <grid-template-rows> / <grid-template-columns>;
+```
 
-/* grid-template-columns */ 
+###  ```grid-template-columns```
+
+```css
 grid-template-columns: 90px 50px 120px; 
 grid-template-columns: 1fr 1fr 1fr; 
 grid-template-columns: 3rem 25% 1fr 2fr;
@@ -25,10 +34,18 @@ grid-template-columns: repeat(4, min-content);
 grid-template-columns: repeat(4, max-content); 
 grid-template-columns: minmax(200px, 1fr) minmax(450px, 1fr);
 grid-template-columns: minmax(min-content, max-content) minmax(min-content, max-content); 
-
-/* grid-template */
-grid-template: none | <grid-template-rows> / <grid-template-columns>;
+grid-template-columns: repeat(auto-fill, 50%);  
+grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));  
 ```
+
+```css
+/* grid-template-rows*/
+grid-template-rows: 50px 100px; 
+grid-template-rows: minmax(100px, auto);
+grid-template-rows: repeat(4, 100px);
+grid-template-rows: minmax(120px, auto) repeat(2, 100px);
+
+
 
 #### ```grid-gap```
 
@@ -86,7 +103,7 @@ grid-gap: 100px 1em
 /* <align-content> / <justify-content> */ 
 ```
 
-## Grid Items
+### items
 
 #### ```grid-row/grid-column```
 
