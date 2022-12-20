@@ -13,13 +13,13 @@
 display: grid | inline-grid;
 ```
 
-###  ```grid-template```
+####  ```grid-template```
 
 ```css
 grid-template: none | <grid-template-rows> / <grid-template-columns>;
 ```
 
-###  ```grid-template-columns```
+####  ```grid-template-columns```
 
 ```css
 grid-template-columns: 90px 50px 120px; 
