@@ -28,14 +28,19 @@ grid-template: none | <grid-template-rows> / <grid-template-columns>;
 grid-template-columns: 90px 50px 120px; 
 grid-template-columns: 1fr 1fr 1fr; 
 grid-template-columns: 3rem 25% 1fr 2fr;
-grid-template-columns: minmax(auto, 50%) 1fr 3em;
+
+/* repeat */ 
 grid-template-columns: repeat(3, 1fr) | 30px repeat(3, 1fr) 30px;
 grid-template-columns: repeat(4, min-content); 
 grid-template-columns: repeat(4, max-content); 
+grid-template-columns: repeat(auto-fill, 50%);  
+grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); 
+
+/* minmax */ 
+grid-template-columns: minmax(auto, 50%) 1fr 3em;
 grid-template-columns: minmax(200px, 1fr) minmax(450px, 1fr);
 grid-template-columns: minmax(min-content, max-content) minmax(min-content, max-content); 
-grid-template-columns: repeat(auto-fill, 50%);  
-grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));  
+ 
 ```
 
 ```css
