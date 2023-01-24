@@ -1,5 +1,12 @@
 ### Including Fonts
 ```css
+@font-face {
+  font-family: "Roboto";
+  src:
+    local("Roboto Regular"),
+    url("roboto.woff") format("woff");
+}
+
 @font-face{
 	font-family: "Open Sans"; 
 	src: url('../fonts/OpenSans.ttf');
@@ -10,9 +17,8 @@ sans-serif – без засечек
 serif – с засечками
 monospace - комьпютерные
 
-p
-{
-Font-family: Verdana, Tahoma, sans-serif;
+p{
+font-family: Verdana, Tahoma, sans-serif;
 }
 ```
 
