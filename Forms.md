@@ -24,6 +24,7 @@
 * [Автофокус ```autofocus```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%B0%D0%B2%D1%82%D0%BE%D1%84%D0%BE%D0%BA%D1%83%D1%81)
 * [Выбор из диапазона ```range```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%B2%D1%8B%D0%B1%D0%BE%D1%80-%D0%B8%D0%B7-%D0%B4%D0%B8%D0%B0%D0%BF%D0%B0%D0%B7%D0%BE%D0%BD%D0%B0)
 * [Область для вывода результата ```output```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C-%D0%B4%D0%BB%D1%8F-%D0%B2%D1%8B%D0%B2%D0%BE%D0%B4%D0%B0-%D1%80%D0%B5%D0%B7%D1%83%D0%BB%D1%8C%D1%82%D0%B0%D1%82%D0%B0)
+* [Группировка полей формы ```fieldset```]()
 
 ### Формы. Знакомство
 
@@ -336,8 +337,29 @@
 Значение по умолчанию при этом можно не задавать, тогда область вывода будет пустой.
 
 
+### Группировка полей формы
 
+Для того, чтобы зрительно отделить одни поля от других используется тег ```fieldset```.
 
+```html
+<fieldset>
+  <input type="text">
+</fieldset>
+<fieldset>
+  <textarea></textarea>
+</fieldset>
+```
+
+По умолчанию браузеры отображают результат в виде рамки вокруг этой группы полей, но при помощи CSS можно изменить его внешний вид.
+
+Для каждой группы можно добавить её заголовок. Для этого внутрь тега ```fieldset``` надо поместить тег ```legend```:
+
+```html
+<fieldset>
+  <legend>Заголовок группы</legend>
+  <input type="text">
+</fieldset>
+```
 
 
 
