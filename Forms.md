@@ -29,6 +29,7 @@
 * [Поле ввода телефона ```tel```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%BF%D0%BE%D0%BB%D0%B5-%D0%B2%D0%B2%D0%BE%D0%B4%D0%B0-%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD%D0%B0)
 * [Подсказка при заполнении полей ```placeholder```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%BF%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B7%D0%BA%D0%B0-%D0%BF%D1%80%D0%B8-%D0%B7%D0%B0%D0%BF%D0%BE%D0%BB%D0%BD%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BF%D0%BE%D0%BB%D0%B5%D0%B9)
 * [Поля ввода адресов сайтов ```url``` и ```email```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%BF%D0%BE%D0%BB%D1%8F-%D0%B2%D0%B2%D0%BE%D0%B4%D0%B0-%D0%B0%D0%B4%D1%80%D0%B5%D1%81%D0%BE%D0%B2-%D1%81%D0%B0%D0%B9%D1%82%D0%BE%D0%B2-%D0%B8-email)
+* [Поле выбора цвета ```color```]()
 
 ### Формы. Знакомство
 
@@ -395,7 +396,15 @@
 <input type="url">
 ```
 
+### Поле выбора цвета
 
+В HTML5 добавили новый тип ```color```, предназначенный для полей выбора цвета. При клике на такое поле появляется окно с возможностью выбрать цвет из палитры.
+
+```html
+<input type="color">
+```
+
+Если браузер не поддерживает поле для выбора цвета, то вместо него отображается обычное текстовое поле.
 
 
 
