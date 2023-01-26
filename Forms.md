@@ -12,6 +12,7 @@
 * [«Мультиселект» ```multiple```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%BC%D1%83%D0%BB%D1%8C%D1%82%D0%B8%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82)
 * [Поле для загрузки файлов ```file```](https://github.com/uniqcle/CSS/wiki/Forms#%D0%BF%D0%BE%D0%BB%D0%B5-%D0%B4%D0%BB%D1%8F-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%B8-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2)
 * [Скрытое поле ```hidden```](https://github.com/uniqcle/CSS/wiki/Forms#%D1%81%D0%BA%D1%80%D1%8B%D1%82%D0%BE%D0%B5-%D0%BF%D0%BE%D0%BB%D0%B5)
+* [Простая кнопка ```button```]()
 
 ### Формы. Знакомство
 
@@ -169,21 +170,38 @@
 
 Скрытое поле — это тег ```<input>``` с типом ```hidden```.
 
-
-
-
-
-
-
-
-
-
 ### Простая кнопка
+
 Самая простая кнопка создаётся с помощью тега ```<input>``` c типом ```button```. При нажатии на такую кнопку никаких действий не происходит, а все необходимые действия обычно задаются при помощи JavaScript.
 
 ```html
 <input type="button" value="Кнопка">
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 <details>
 <summary> Шаблон формы HTML5 </summary>
