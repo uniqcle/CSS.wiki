@@ -9,19 +9,7 @@
 
    - [Including CSS](https://github.com/uniqcle/CSS/wiki/Include-CSS)
    - [Media Queries](https://github.com/uniqcle/CSS/wiki/Media-Queries)
-
-</details>
-
-<details> 
-<summary>  CSS Selectors  </summary> 
-
-  - [Tag Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#tag-selectors)
-  - [Class Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#class-selectors)
-  - [ID Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#id-selectors)
-  - [Attribute Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#attribute-selectors)
-  - [Priority](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#priority)
-  - [Inheritance](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#inheritance)
-  - [Pseudo Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#pseudo-selectorselements)
+   - [Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
 
 </details>
 
