@@ -4,7 +4,7 @@
 
 ### CSS
 
-<details> 
+<details open> 
 <summary>  Intro </summary> 
 
    - [Including CSS](https://github.com/uniqcle/CSS/wiki/Include-CSS)
