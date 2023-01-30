@@ -6,7 +6,7 @@
 * [Псевдокласс ```:nth-last-child```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-nth-last-child)
 * [Псевдоклассы ```:first-of-type```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-first-of-type), [```:last-of-type```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-last-of-type), [```:nth-of-type```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-nth-of-type), [```:nth-last-of-type```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-nth-last-of-type)
 * [Селектор последующих элементов ```селектор1 ~ селектор2```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D1%80-%D0%BF%D0%BE%D1%81%D0%BB%D0%B5%D0%B4%D1%83%D1%8E%D1%89%D0%B8%D1%85-%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82%D0%BE%D0%B2-%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D1%801--%D1%81%D0%B5%D0%BB%D0%B5%D0%BA%D1%82%D0%BE%D1%802)
-* [Псевдокласс ```:empty```]()
+* [Псевдокласс ```:empty```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-empty)
 
 Сафари, Хром ```-webkit-``` /  Мозила ```-moz-``` / Опера  ```-o-``` / Explorer ```–ms-```
  
