@@ -9,7 +9,7 @@
 * [Псевдокласс ```:empty```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-empty)
 * [Псевдокласс ```:only-child```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-only-child)
 * [Псевдокласс ```:only-of-type```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D0%BA%D0%BB%D0%B0%D1%81%D1%81-only-of-type)
-* [Псевдоэлемент ```::before```]()
+* [Псевдоэлемент ```::before```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors#%D0%BF%D1%81%D0%B5%D0%B2%D0%B4%D0%BE%D1%8D%D0%BB%D0%B5%D0%BC%D0%B5%D0%BD%D1%82-before)
 
 Сафари, Хром ```-webkit-``` /  Мозила ```-moz-``` / Опера  ```-o-``` / Explorer ```–ms-```
  
