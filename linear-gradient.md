@@ -1,5 +1,6 @@
 - [Простейший градиент](https://github.com/uniqcle/CSS/wiki/linear-gradient#%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%B5%D0%B9%D1%88%D0%B8%D0%B9-%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82)
 - [Направление градиента](https://github.com/uniqcle/CSS/wiki/linear-gradient#%D0%BD%D0%B0%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B3%D1%80%D0%B0%D0%B4%D0%B8%D0%B5%D0%BD%D1%82%D0%B0)
+- [Градиенты под углом]()
 
 ### Простейший градиент
 
@@ -31,3 +32,18 @@ background-image: linear-gradient(to right, yellow, green);
 ```css
 background-image: linear-gradient(to right top, yellow, green); 
 ```
+
+### Градиенты под углом
+
+Направление линейного градиента можно задавать и в виде произвольного угла, например, ```245°```. Направление в градусах задаётся с помощью единицы измерения ```deg```. Можно задавать положительные и отрицательные углы.  
+
+```css
+background-image: linear-gradient(90deg, yellow, green);
+background-image: linear-gradient(-135deg, yellow, green);
+```
+
+Углы градиента отсчитываются так:
+
+Схематичное изображение механизма расчёта углов в градиенте
+
+```0deg``` соответствует 12 часам, а отсчёт угла идет по часовой стрелке. В случае, если угол задан отрицательным значением, например, ```-90deg```, то он отсчитывается против часовой стрелки.
