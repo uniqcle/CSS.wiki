@@ -11,6 +11,7 @@
    - [Media Queries](https://github.com/uniqcle/CSS/wiki/Media-Queries)
    - [Selectors](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
    - [```box-shadow```](https://github.com/uniqcle/CSS/wiki/box-shadow)
+   - [```linear-gradient```](https://github.com/uniqcle/CSS/wiki/linear-gradient)
 
 </details>
 
