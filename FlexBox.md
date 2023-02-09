@@ -12,10 +12,20 @@ flex-wrap: nowrap/wrap/wrap-reverse/inherit/initial; /* Перенос блок�
 ```css
 flex-flow: flex-direction / flex-wrap;
 ```
+
+### Свойство ```justify-content```, выравнивание вдоль главной оси
+
+Вместо «горизонтального» выравнивания во флексбоксе используется свойство для распределения элементов вдоль главной оси — ```justify-content```. Это свойство задаётся для флекс-контейнера.
+
+Его значением по умолчанию является ```flex-start```. При этом значении элементы располагаются у начала главной оси.
+
+Чтобы элементы располагались по центру главной оси, нужно задать для ```justify-content``` значение ```center```.
+
 ```css
 /* vertical */ 
 justify-content: center/flex-start/flex-end/space-around/space-between;
 ```
+
 ```css
 /* horizontal */ 
 align-items: center/flex-start/flex-end/center/stretch; 
