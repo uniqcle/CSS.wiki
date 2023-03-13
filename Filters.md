@@ -1,5 +1,5 @@
-- [Яркость и контрастность, brightness и contrast]()
-- [Бесцветность и сепия, grayscale и sepia]()
+- [Яркость и контрастность, ```brightness``` и ```contrast```]()
+- [Бесцветность и сепия, ```grayscale``` и ```sepia```]()
 
 
 ### Яркость и контрастность, brightness и contrast
