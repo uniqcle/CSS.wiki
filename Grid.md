@@ -1,10 +1,3 @@
-### container 
-
-* short [```grid-template```]() 
-  - [```grid-template-columns```]()
-  - [```grid-template-rows```]()
-* [```grid-template-areas```]()
-
 ```css
 .grid{
   display: grid; 
@@ -153,7 +146,7 @@ grid-column-gap: 5rem;
  
 
 <details>  
-<summary> justify-content / align-content </summary>
+<summary> justify-items/align-items </summary>
 
 
 ```justify-items``` horizontal / ```align-items``` vertical
@@ -167,16 +160,19 @@ align-items: start | end | center | stretch;
 
 
 
-   
+<details>  
+<summary> justify-content/align-content </summary>
 
 ```css
 justify-content: start | end | center | stretch | space-around | space-between | space-evenly;    
 align-content: start | end | center | stretch | space-around | space-between | space-evenly;    
 ```
 
-### items
+</details>
 
-#### ```grid-row/grid-column```
+   
+<details>  
+<summary> grid-row/grid-column </summary>
 
 ```css
 /*
@@ -194,15 +190,21 @@ grid-row: 1 / 4;
 grid-column: left-column / right-column;
 ```
 
-#### ```justify-self```/ ```align-self``` 
+</details>
+
+<details>  
+<summary> justify-self/ align-self </summary>
 
 ```css
 justify-self: start | end | center | stretch; /* horizontal */ 
 align-self: start | end | center | stretch;   /* vertical */ 
 ```
 
+</details>
 
-#### ```grid-area```
+ 
+<details>  
+<summary>grid-area </summary>
 
 ```css
 /*
@@ -218,7 +220,11 @@ align-self: start | end | center | stretch;   /* vertical */
 }
 ```
 
-#### ```place-self```
+</details> 
+
+ 
+<details>  
+<summary>place-self</summary>
 
 ```css
 /* place-self sets both the align-self and justify-self properties in a single declaration. 
@@ -232,3 +238,8 @@ auto – The “default” alignment for the layout mode.
   place-self: center stretch;
 }
 ```
+
+</details>
+
+ 
+
