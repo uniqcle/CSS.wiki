@@ -60,9 +60,14 @@
 
 # container
 
+<details>  
+<summary>display: grid</summary>
+
 ```css
 display: grid | inline-grid;
 ```
+</details>
+
 
 ####  ```grid-template```
 
