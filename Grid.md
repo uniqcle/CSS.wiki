@@ -35,7 +35,6 @@
   /* start end center stretch */ 
   justify-items: start; 
   align-items: end; 
-
 }
 
 
@@ -48,12 +47,11 @@
   grid-column: 1/5; 
 }
 
-
 .grid > div:nth-child(2){
-    grid-row-start: 2; 
-    grid-row-end: 4; 
+  grid-row-start: 2; 
+  grid-row-end: 4; 
   
-    grid-row: 2/4; 
+  grid-row: 2/4; 
 }
 ```
  
