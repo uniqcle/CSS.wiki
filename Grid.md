@@ -5,7 +5,57 @@
   - [```grid-template-rows```]()
 * [```grid-template-areas```]()
 
-### items
+```css
+.grid{
+  display: grid; 
+  /* разбивака на колонки/ряды */ 
+  grid-template-columns: minmax(10px, 100px) 1fr repeat(2, 100px); 
+  /* auto-fill автозаполнение сетки, создавая переносы на новые строки*/ 
+  grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); 
+  /* auto-fit автозаполнение сетки, создавая переносы на новые строки, но
+  так чтобы занять все доступное пространство в строке */ 
+  grid-template-columns: repeat(auto-fit, minmax(100px, 1fr)); 
+  grid-template-rows:  100px; 
+
+  /* short grid-template: rows/columns; */ 
+  grid-template: 200px auto / repeat(4, 150px); 
+  
+  /* размеры для неявной сетки */ 
+  grid-auto-columns: auto; 
+  grid-auto-rows: auto;
+  
+  /* расстояние между колонками/рядами */ 
+  grid-column-gap: 5px; 
+  grid-row-gap: 10px; 
+  grid-gap: 10px;   
+  
+  grid-auto-flow: column; /* расположение колонок/рядов */ 
+
+  /* Выравнивание ячеек внутри колонок/рядов */ 
+  /* start end center stretch */ 
+  justify-items: start; 
+  align-items: end; 
+
+}
+
+
+/* перемещение ячеек внутри сетки */ 
+.grid > div:nth-child(1){
+  grid-column-start: 1; /* начинается */ 
+  grid-column-end: 5;  /* заканчивается */
+
+/* short */ 
+  grid-column: 1/5; 
+}
+
+
+.grid > div:nth-child(2){
+    grid-row-start: 2; 
+    grid-row-end: 4; 
+  
+    grid-row: 2/4; 
+}
+```
  
 
 # container
