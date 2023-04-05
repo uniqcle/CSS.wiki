@@ -69,13 +69,18 @@ display: grid | inline-grid;
 </details>
 
 
-####  ```grid-template```
+<details>  
+<summary>grid-template</summary>
 
 ```css
 grid-template: none | <grid-template-rows> / <grid-template-columns>;
 ```
 
-####  ```grid-template-columns```
+</details>
+
+ 
+<details>  
+<summary>grid-template-columns</summary>
 
 ```css
 grid-template-columns: 90px 50px 120px; 
@@ -98,7 +103,10 @@ grid-template-columns: minmax(min-content, max-content) minmax(min-content, max-
 grid-template-columns: [left-column] 1fr [center-column] 1fr [right-column] 1fr; 
 ```
 
-#### grid-template-rows 
+</details>
+ 
+<details>  
+<summary> grid-template-rows </summary>
 
 ```css
 grid-template-rows: 50px 100px; 
@@ -107,7 +115,11 @@ grid-template-rows: repeat(4, 100px);
 grid-template-rows: minmax(120px, auto) repeat(2, 100px);
 ```
 
-#### ```grid-template-areas```
+</details> 
+
+<details>  
+<summary>grid-template-areas</summary>
+
 
 ```css
 grid-template-columns: repeat(3, 1fr); 
@@ -119,7 +131,11 @@ grid-template-areas: "header header header"
 grid-area: header; 
 ```
 
-#### ```grid-gap```
+</details> 
+
+<details>  
+<summary>grid-gap</summary>
+
 
 ```css
 /* standard */
@@ -133,14 +149,26 @@ grid-row-gap:    20px;
 grid-column-gap: 5rem;
 ```
 
-#### ```justify-items``` horizontal / ```align-items``` vertical
+</details>
+ 
+
+<details>  
+<summary> justify-content / align-content </summary>
+
+
+```justify-items``` horizontal / ```align-items``` vertical
 
 ```css
 justify-items: start | end | center | stretch;
 align-items: start | end | center | stretch;
-```
+``` 
 
-#### ```justify-content``` / ```align-content``` 
+</details> 
+
+
+
+   
+
 ```css
 justify-content: start | end | center | stretch | space-around | space-between | space-evenly;    
 align-content: start | end | center | stretch | space-around | space-between | space-evenly;    
