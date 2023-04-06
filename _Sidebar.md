@@ -9,6 +9,10 @@
 
    - [Including CSS](https://github.com/uniqcle/CSS/wiki/Include-CSS)
    - [Media Queries](https://github.com/uniqcle/CSS/wiki/Media-Queries)
+   - [fonts](https://github.com/uniqcle/CSS/wiki/Fonts)
+   - [text](https://github.com/uniqcle/CSS/wiki/text)
+   - [border](https://github.com/uniqcle/CSS/wiki/border)
+   - [list-style](https://github.com/uniqcle/CSS/wiki/List-style)
    - [Псевдоклассы ```:```, Псевдоэлементы ```::```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
    - [```box-shadow```](https://github.com/uniqcle/CSS/wiki/box-shadow)
    - [```linear-gradient```](https://github.com/uniqcle/CSS/wiki/linear-gradient)
@@ -22,51 +26,7 @@
 </details>
 
 
-<details> 
-<summary>  Fonts  </summary> 
-
-  - [Including Fonts](https://github.com/uniqcle/CSS/wiki/Fonts#including-fonts)
-  - [Short Record](https://github.com/uniqcle/CSS/wiki/Fonts#short-record)
-  - [Font Size](https://github.com/uniqcle/CSS/wiki/Fonts#font-size)
-  - [Bold, Cursive](https://github.com/uniqcle/CSS/wiki/Fonts#bold-cursive)
-
-</details>
-
-<details> 
-<summary>  Text </summary> 
-
-  - [Underline](https://github.com/uniqcle/CSS/wiki/text#underline)
-  - [Alignment](https://github.com/uniqcle/CSS/wiki/text#alignment)
-  - [Red Line](https://github.com/uniqcle/CSS/wiki/text#red-line)
-  - [Line/Height/Spacing](https://github.com/uniqcle/CSS/wiki/text#line-height-spacing)
-  - [Letter Case](https://github.com/uniqcle/CSS/wiki/text#letter-case)
-  - [Text Shadow](https://github.com/uniqcle/CSS/wiki/text#text-shadow)
-  - [Word Wrap](https://github.com/uniqcle/CSS/wiki/text#word-wrap)
-
-</details>
-
-<details> 
-<summary>  Border </summary> 
-
-  - [Short Record](https://github.com/uniqcle/CSS/wiki/border#short-record)
-  - [Border Width](https://github.com/uniqcle/CSS/wiki/border#border-width)
-  - [Border Style](https://github.com/uniqcle/CSS/wiki/border#border-style)
-  - [Border Color](https://github.com/uniqcle/CSS/wiki/border#border-color)
-  - [Border Radius](https://github.com/uniqcle/CSS/wiki/border#border-radius)
-
-</details>
-
-<details> 
-<summary>  List Style </summary> 
-
-  - [Short List](https://github.com/uniqcle/CSS/wiki/List-style#short-list)
-  - [List Style Type](https://github.com/uniqcle/CSS/wiki/List-style#list-style-type)
-  - [List Style Position](https://github.com/uniqcle/CSS/wiki/List-style#list-style-position)
-  - [List Style Image](https://github.com/uniqcle/CSS/wiki/List-style#list-style-image)
-
-</details>
-
-<details> 
+<details open> 
 <summary>  Block Model </summary> 
 
   - [margin/padding](https://github.com/uniqcle/CSS/wiki/Block-Model#marginpadding)
