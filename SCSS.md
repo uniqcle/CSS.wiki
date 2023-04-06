@@ -103,10 +103,9 @@ $height: 250px;
 ```css
 /* для динамического, чтоб не было дублирования */ 
 @mixin my-mixin($height, $color){
+    @extend %extend-example;
     color: $color; 
     height: $height; 
-
-    @extend %extend-example; 
 }
 ```
 ```css
