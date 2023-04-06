@@ -24,6 +24,8 @@ $height: 250px;
 
 ### ```%extend{}```
 
+> Расширение/Наследование
+
 ```css
 %extend-example{
     display: inline-block; 
@@ -31,6 +33,10 @@ $height: 250px;
     border: 1px dotted gray; 
     width: $content-width; 
 }
+```
+
+```css
+@extend %extend-example; 
 ```
 
 ### ```@mixin(){}```
@@ -43,6 +49,9 @@ $height: 250px;
 
     @extend %extend-example; 
 }
+```
+```css
+@include my-mixin($height, $color);
 ```
 
 <details>
