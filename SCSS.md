@@ -6,7 +6,7 @@
 sass
  - common
  - components
-main.scss
+ - main.scss
 ```
 
 ### переменные
@@ -45,7 +45,6 @@ $height: 250px;
 <summary>@mixin flexible(){} </summary>
 
 ```css
-/* @mixin */ 
 @mixin flexible () {
     display: flex;
     justify-content: center;
@@ -77,7 +76,10 @@ $height: 250px;
 @include border-radius(10px); }
 ```
 
-> кнопки, у которой будет меняться фон в зависимости от её ширины.
+</details>
+
+<details>
+<summary> Кнопки, у которой будет меняться фон в зависимости от её ширины </details>
 
 ```css
 @mixin button-color ($height, $width) {
