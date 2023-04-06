@@ -1,4 +1,9 @@
-> ```sass --watch sass/main.scss:css/main.css ```
+> compile 
+
+ ```
+sass sass/index.scss:css/index.css
+sass --watch sass/main.scss:css/main.css 
+```
 
 ### структура
 
