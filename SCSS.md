@@ -192,7 +192,47 @@ $height: 250px;
 }
 ```
 
-### ветвления
+### ветвления ```@if```
+
+```html
+<button class="btn btn__default">Test</button>
+```
+
+```css
+@mixin btn($type:false){
+
+    @if($type == 'success'){
+        background-color: green; 
+
+    } @else if($type == 'primary'){
+        background-color: blue; 
+
+    } @else if($type == 'danger'){
+
+        background-color: red; 
+    } @else {
+        background-color: white; 
+    }
+}
+
+.btn{
+    &__primary{
+        @include btn('primary'); 
+    }
+
+    &__success{
+        @include btn('success'); 
+    }
+
+    &__danger{
+        @include btn('danger'); 
+    }
+
+    &__default{
+        @include btn(); 
+    }
+}
+```
 
 ### циклы 
 
