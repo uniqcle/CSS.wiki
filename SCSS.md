@@ -1,11 +1,15 @@
 > ```sass --watch sass/main.scss:css/main.css ```
 
+### структура
+
 ```
 sass
  - common
  - components
 main.scss
 ```
+
+### переменные
 
 ```css
 /* variables */ 
@@ -14,10 +18,9 @@ $color: orange;
 $height: 250px; 
 ```
 
-> ```%extend{}```
+### ```%extend{}```
 
 ```css
- 
 %extend-example{
     display: inline-block; 
     color: papayawhip; 
@@ -26,17 +29,20 @@ $height: 250px;
 }
 ```
 
-> ```@mixin(){}```
-
+### ```@mixin(){}
 
 ```css
+/* для динамического, чтоб не было дублирования */ 
 @mixin my-mixin($height, $color){
     color: $color; 
     height: $height; 
 
-    @extend 
+    @extend %extend-example; 
 }
 ```
+
+<details>
+<summary>@mixin flexible(){} </summary>
 
 ```css
 /* @mixin */ 
@@ -52,7 +58,11 @@ $height: 250px;
   }
 ```
 
-> Пример работы с несколькими браузерами
+</details>
+
+<details>
+<summary> Пример работы с несколькими браузерами </summary>
+
 
 ```css
 @mixin border-radius($radius) {        // Префиксы для:
@@ -63,7 +73,8 @@ $height: 250px;
             border-radius: $radius;    // Стандартный CSS
   }
 // Пример использования миксина border-radius после его создания
-.box { @include border-radius(10px); }
+.box { 
+@include border-radius(10px); }
 ```
 
 > кнопки, у которой будет меняться фон в зависимости от её ширины.
@@ -81,3 +92,33 @@ $height: 250px;
     @include button-color(20px, 30px)
 }
 ```
+
+</details>
+
+> ```basic example ```
+
+```css
+@import './common/_reset'; 
+@import './common/_variables';
+@import './common/_extends'; 
+@import './common/_mixins'; 
+
+.body{
+    &--red{
+        background-color: red; 
+    }
+
+    &__div{
+
+        @extend %extend-example; 
+       
+        &--green{
+            background-color: green;
+            
+            @include my-mixin($height, $color); 
+
+        }
+    }
+}
+```
+
