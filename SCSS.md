@@ -293,7 +293,7 @@ $sizes: 12px, 14px, 16px, 18px;
 ```
 
 ```css
- //c map
+ /* c map */ 
  $btn-map: (
     primary blueviolet white, 
     success palegreen black, 
