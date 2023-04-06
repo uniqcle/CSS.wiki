@@ -237,6 +237,7 @@ $height: 250px;
 ### циклы 
 
 ```css
+/* со списками */ 
 $sizes: 12px, 14px, 16px, 18px; 
 
 @each $value in $sizes {
