@@ -29,7 +29,7 @@ $height: 250px;
 }
 ```
 
-### ```@mixin(){}
+### ```@mixin(){}```
 
 ```css
 /* для динамического, чтоб не было дублирования */ 
@@ -95,7 +95,7 @@ $height: 250px;
 
 </details>
 
-> ```basic example ```
+### вложенность
 
 ```css
 @import './common/_reset'; 
@@ -109,14 +109,11 @@ $height: 250px;
     }
 
     &__div{
-
         @extend %extend-example; 
        
         &--green{
             background-color: green;
-            
             @include my-mixin($height, $color); 
-
         }
     }
 }
