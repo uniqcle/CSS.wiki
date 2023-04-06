@@ -26,7 +26,8 @@ $height: 250px;
 }
 ```
 
-> ```@mixin(){}
+> ```@mixin(){}```
+
 
 ```css
 @mixin my-mixin($height, $color){
@@ -37,9 +38,8 @@ $height: 250px;
 }
 ```
 
-```@mixin```
-
 ```css
+/* @mixin */ 
 @mixin flexible () {
     display: flex;
     justify-content: center;
