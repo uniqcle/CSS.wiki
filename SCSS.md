@@ -79,7 +79,7 @@ $height: 250px;
 </details>
 
 <details>
-<summary> Кнопки, у которой будет меняться фон в зависимости от её ширины </details>
+<summary> Кнопки, у которой будет меняться фон в зависимости от её ширины </summary>
 
 ```css
 @mixin button-color ($height, $width) {
