@@ -236,4 +236,32 @@ $height: 250px;
 
 ### циклы 
 
+```css
+$sizes: 12px, 14px, 16px, 18px; 
+
+@each $value in $sizes {
+ 
+    .font-#{$value} {
+        font-size: $value; 
+    }
+}
+```
+```css
+.font-12px {
+  font-size: 12px;
+}
+
+.font-14px {
+  font-size: 14px;
+}
+
+.font-16px {
+  font-size: 16px;
+}
+
+.font-18px {
+  font-size: 18px;
+}
+```
+
 ### функции
