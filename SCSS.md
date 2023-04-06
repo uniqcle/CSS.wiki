@@ -5,6 +5,10 @@
 ```
 sass
  - common
+   - _extends.scss
+   - _mixins.scss
+   - _reset.scss
+   - vars.scss
  - components
  - main.scss
 ```
