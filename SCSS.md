@@ -1,4 +1,43 @@
-### ```@mixin```
+> ```sass --watch sass/main.scss:css/main.css ```
+
+```
+sass
+ - common
+ - components
+main.scss
+```
+
+```css
+/* variables */ 
+$content-width: 1250px; 
+$color: orange; 
+$height: 250px; 
+```
+
+> ```%extend{}```
+
+```css
+ 
+%extend-example{
+    display: inline-block; 
+    color: papayawhip; 
+    border: 1px dotted gray; 
+    width: $content-width; 
+}
+```
+
+> ```@mixin(){}
+
+```css
+@mixin my-mixin($height, $color){
+    color: $color; 
+    height: $height; 
+
+    @extend 
+}
+```
+
+```@mixin```
 
 ```css
 @mixin flexible () {
