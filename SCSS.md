@@ -330,4 +330,20 @@ $sizes: 12px, 14px, 16px, 18px;
 }
 ```
 
-### функции
+### ```@function```
+
+```css
+ @function pow($base, $exp){
+    $result: 1; 
+
+    @for $i from 1 through $exp{
+        $result: $result * $base; 
+    }
+
+   @return $result; 
+ }
+
+ .example{
+    font-size: pow(2,8) * 1px; 
+ }
+```
