@@ -292,4 +292,42 @@ $sizes: 12px, 14px, 16px, 18px;
 }
 ```
 
+```css
+ //c map
+ $btn-map: (
+    primary blueviolet white, 
+    success palegreen black, 
+    danger indianred white, 
+    default white black
+ ); 
+
+ @each $name, $bg-color, $font-color in $btn-map {
+    .btn.btn-#{$name}{
+        background-color: $bg-color; 
+        color: $font-color; 
+    }
+ }
+```
+```css
+.btn.btn-primary {
+  background-color: blueviolet;
+  color: white;
+}
+
+.btn.btn-success {
+  background-color: palegreen;
+  color: black;
+}
+
+.btn.btn-danger {
+  background-color: indianred;
+  color: white;
+}
+
+.btn.btn-default {
+  background-color: white;
+  color: black;
+}
+```
+
 ### функции
