@@ -8,7 +8,7 @@ sass
    - _extends.scss
    - _mixins.scss
    - _reset.scss
-   - vars.scss
+   - _vars.scss
  - components
  - main.scss
 ```
