@@ -16,6 +16,8 @@
    - [Flexbox](https://github.com/uniqcle/CSS/wiki/FlexBox)
    - [Grid](https://github.com/uniqcle/CSS/wiki/Grid)
    - [SCSS](https://github.com/uniqcle/CSS/wiki/SCSS)
+   - [Animation](https://github.com/uniqcle/CSS/wiki/Animation)
+   - [Bootstrap 3](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3)
 
 </details>
 
@@ -84,34 +86,6 @@
 </details> 
 
 
-<details> 
-<summary>  Animation </summary> 
-
-  - [Animation](https://github.com/uniqcle/CSS/wiki/Animation)
-
-</details>
-
-<details> 
-<summary> Bootstrap v.3 </summary> 
-
-  - [Grid](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#grid)
-  - [Typography](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#typography)
-  - [Table](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#table)
-  - [Forms](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#forms)
-  - [Buttons](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#buttons)
-  - [GlyphIcons](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#glyphicons)
-  - [Menu](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#menu)
-  - [Panels](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#panels)
-  - [Accordion](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#accordion)
-  - [Modal](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#modal)
-  - [Tabs](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#tabs)
-  - [Tips](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#tips)
-  - [Slider](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#slider)
-  - [Progress Bar](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#progress-bar)
-  - [BreadCrumbs](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#breadcrumbs)
-  - [Window Alert](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3#window-alert)
-
-</details>
 
 
 <details> 
