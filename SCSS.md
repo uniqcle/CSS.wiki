@@ -234,7 +234,34 @@ $height: 250px;
 }
 ```
 
-### циклы 
+### lists, maps
+
+```css
+/* lists */ 
+$colors: #fff, #000, #333, #ccc; 
+$sizes: 12px, 14px, 16px, 18px; 
+
+/* maps */ 
+$breakpoints: (
+    xxl: 1920px, 
+    xl: 1280px, 
+    md: 1024px, 
+    sm: 767px, 
+    xs: 576px
+); 
+
+$font-weights: (
+    "regular": 400, 
+    "medium": 500, 
+    "bold": 700
+); 
+
+.example{
+    font-weight: map-get($font-weights, "bold"); 
+}
+```
+
+### ```@each```
 
 ```css
 /* со списками */ 
