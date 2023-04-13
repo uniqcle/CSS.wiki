@@ -24,13 +24,12 @@ sass
 ```css
 *, *:before, *:after{
     box-sizing: border-box;
+    margin: 0; 
+    padding: 0; 
 }
 
 html, body, div, span, object, iframe, figure, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, code, em, img, small, strike, strong, sub, sup, tt, b, u, i, ol, ul, li, fieldset, form, label, table, caption, tbody, tfoot, thead, tr, th, td, main, canvas, embed, footer, header, nav, section, video{
-    margin: 0;
-    padding: 0;
     border: 0;
-    font-size: 100%;
     font: inherit;
     vertical-align: baseline;
     text-rendering: optimizeLegibility;
@@ -64,9 +63,32 @@ table{
     border-spacing: 0;
 }
 
-input{
+
+a{
+    color: inherit; 
+    text-decoration: none;
+}
+
+input, button{
+    border: none; 
+    font-family: inherit;
+    font-size: inherit;
     -webkit-appearance: none;
     border-radius: 0;
+}
+
+button, input[type="submit"]{
+    cursor: pointer; 
+    background: none; 
+}
+
+input:focus, button:focus{
+    outline: none; 
+}
+
+img {
+    display: block; 
+    max-width: 100%; 
 }
 ```
 
