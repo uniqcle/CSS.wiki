@@ -30,7 +30,8 @@ div {
 }
 
 div {
-    /* Если шрифт из файла не загрузился, использовать Arial или Helvetica, на крайний случай — любой шрифт без засечек в системе пользователя */
+    /* Если шрифт из файла не загрузился, использовать Arial или Helvetica, 
+    на крайний случай — любой шрифт без засечек в системе пользователя */
     font-family: 'Best Font Ever', 'Arial', 'Helvetica', sans-serif;
     font-weight: bold;
     font-style: italic;
