@@ -21,6 +21,7 @@
     font-style: italic;
     font-weight: bold;
 }
+```
 
 ### Применяем 
 
