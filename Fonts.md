@@ -22,7 +22,9 @@
     font-weight: bold;
 }
 
-/* применяем */ 
+### Применяем 
+
+```css
 div {
     font-family: 'Best Font Ever';
     font-weight: bold;
