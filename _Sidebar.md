@@ -5,7 +5,7 @@
 ### CSS
 
    - [Intro](https://github.com/uniqcle/CSS/wiki/intro)
-   - [fonts](https://github.com/uniqcle/CSS/wiki/Fonts)
+   - [```font-```](https://github.com/uniqcle/CSS/wiki/Fonts)
    - [text](https://github.com/uniqcle/CSS/wiki/text)
    - [border](https://github.com/uniqcle/CSS/wiki/border)
    - [list-style](https://github.com/uniqcle/CSS/wiki/List-style)
