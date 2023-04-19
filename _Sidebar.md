@@ -4,10 +4,7 @@
 
 ### CSS
 
-<details open> 
-<summary>  Intro </summary> 
-
-   - [Including CSS](https://github.com/uniqcle/CSS/wiki/Include-CSS)
+   - [Intro](https://github.com/uniqcle/CSS/wiki/Include-CSS)
    - [Media Queries](https://github.com/uniqcle/CSS/wiki/Media-Queries)
    - [fonts](https://github.com/uniqcle/CSS/wiki/Fonts)
    - [text](https://github.com/uniqcle/CSS/wiki/text)
@@ -22,8 +19,6 @@
    - [SCSS](https://github.com/uniqcle/CSS/wiki/SCSS)
    - [Animation](https://github.com/uniqcle/CSS/wiki/Animation)
    - [Bootstrap 3](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3)
-
-</details>
 
 
 <details open> 
