@@ -8,7 +8,7 @@
    - [```font-```](https://github.com/uniqcle/CSS/wiki/font-)
    - [```text-```](https://github.com/uniqcle/CSS/wiki/text-)
    - [```border```](https://github.com/uniqcle/CSS/wiki/border)
-   - [list-style](https://github.com/uniqcle/CSS/wiki/List-style)
+   - [```list-style-```](https://github.com/uniqcle/CSS/wiki/list-style-)
    - [Псевдоклассы ```:```, Псевдоэлементы ```::```](https://github.com/uniqcle/CSS/wiki/CSS-Selectors)
    - [```box-shadow```](https://github.com/uniqcle/CSS/wiki/box-shadow)
    - [```linear-gradient```](https://github.com/uniqcle/CSS/wiki/linear-gradient)
