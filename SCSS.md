@@ -22,73 +22,109 @@ sass
 <summary> _reset.scss </summary>
 
 ```css
-*, *:before, *:after{
-    box-sizing: border-box;
-    margin: 0; 
-    padding: 0; 
+/* Reset and base styles  */
+* {
+	padding: 0px;
+	margin: 0px;
+	border: none;
 }
 
-html, body, div, span, object, iframe, figure, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, code, em, img, small, strike, strong, sub, sup, tt, b, u, i, ol, ul, li, fieldset, form, label, table, caption, tbody, tfoot, thead, tr, th, td, main, canvas, embed, footer, header, nav, section, video{
-    border: 0;
-    font-family: inherit;
-    vertical-align: baseline;
-    text-rendering: optimizeLegibility;
-    -webkit-font-smoothing: antialiased;
-    text-size-adjust: none;
+*,
+*::before,
+*::after {
+	box-sizing: border-box;
 }
 
-footer, header, nav, section, main{
-    display: block;
+:focus,
+:active {
+	/*outline: none;*/
 }
 
-body{
-    line-height: 1;
+a:focus,
+a:active {
+	/* outline: none;*/
 }
 
-ol, ul{
-    list-style: none;
+/* Links */
+
+a, a:link, a:visited  {
+    /* color: inherit; */
+    text-decoration: none;
+    /* display: inline-block; */
 }
 
-blockquote, q{
-    quotes: none;
-}
-
-blockquote:before, blockquote:after, q:before, q:after{
-    content: '';
-    content: none;
-}
-
-table{
-    border-collapse: collapse;
-    border-spacing: 0;
-}
-
-
-a{
-    color: inherit; 
+a:hover  {
+    /* color: inherit; */
     text-decoration: none;
 }
 
-input, button{
-    border: none; 
-    font-family: inherit;
+/* Common */
+
+aside, nav, footer, header, section, main {
+	display: block;
+}
+
+ 
+
+h1, h2, h3, h4, h5, h6, p {
     font-size: inherit;
-    -webkit-appearance: none;
-    border-radius: 0;
+	font-weight: inherit;
 }
 
-button, input[type="submit"]{
-    cursor: pointer; 
-    background: none; 
-}
-
-input:focus, button:focus{
-    outline: none; 
+ul, ul li {
+	list-style: none;
 }
 
 img {
-    display: block; 
-    max-width: 100%; 
+	vertical-align: top;
+}
+
+img, svg {
+	max-width: 100%;
+	height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Form */
+
+input, textarea, button, select {
+	font-family: inherit;
+    font-size: inherit;
+    color: inherit;
+    background-color: transparent;
+}
+
+input::-ms-clear {
+	display: none;
+}
+
+button, input[type="submit"] {
+    display: inline-block;
+    box-shadow: none;
+    background-color: transparent;
+    background: none;
+    cursor: pointer;
+}
+
+input:focus, input:active,
+button:focus, button:active {
+    outline: none;
+}
+
+button::-moz-focus-inner {
+	padding: 0;
+	border: 0;
+}
+
+label {
+	cursor: pointer;
+}
+
+legend {
+	display: block;
 }
 ```
 
