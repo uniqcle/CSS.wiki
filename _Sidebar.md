@@ -18,7 +18,7 @@
    - [SCSS](https://github.com/uniqcle/CSS/wiki/SCSS)
    - [Animation](https://github.com/uniqcle/CSS/wiki/Animation)
    - [Bootstrap 3](https://github.com/uniqcle/CSS/wiki/Bootstrap-v.3)
-
+   - [Tailwind 4](https://github.com/uniqcle/CSS/wiki/Tailwind)
 
 <details open> 
 <summary>  Block Model </summary> 
